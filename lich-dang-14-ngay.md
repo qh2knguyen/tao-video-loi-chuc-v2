@@ -30,7 +30,8 @@ Số liệu người xem do chủ kênh cung cấp ngày 27/12/2026, tính trung
 6. Ghi số liệu sau 24 giờ và 72 giờ: lượt xem, xem trung bình, xem hết, thích, bình luận, lưu, chia sẻ, follower mới và follower/lượt xem.
 7. Mốc tham chiếu từ video thắng: xem trung bình khoảng 8 giây với video 13 giây, xem hết từ 15%, follower/lượt xem khoảng 5–6%.
 8. Ba khung giờ có vai trò khác nhau: 06:00 xây thói quen buổi sáng, 12:00 chạm hoàn cảnh nghỉ trưa, công việc, chi tiêu và bán hàng, 19:30 ưu tiên gia đình. CTA theo dõi chiếm 30/42 video, khoảng 71%; gửi đúng người 6 video, lưu lại 4 video và bình luận thật 2 video.
-9. Không hạ chuẩn khớp môi để đủ ba video. Nếu sản xuất không kịp, ưu tiên khung 06:00 rồi 19:30, khung 12:00 là video kiểm chứng bổ sung.
+9. Chống lặp ý: ba video cùng ngày phải khác trục ý chúc chính, hình ảnh đời sống chính và cách mở đầu; trong chín video gần nhất không lặp trục chính, hình ảnh chính, cụm từ chúc chính hoặc mẫu mở đầu. Cụm “ăn ngon, ngủ yên” và các cụm sáo mòn tương tự chỉ dùng tối đa một lần trong chín video. Xem ngân hàng ý tưởng tại `ngan-hang-y-tuong-loi-chuc.md`.
+10. Không hạ chuẩn khớp môi để đủ ba video. Nếu sản xuất không kịp, ưu tiên khung 06:00 rồi 19:30, khung 12:00 là video kiểm chứng bổ sung.
 
 ## Tuần 1
 

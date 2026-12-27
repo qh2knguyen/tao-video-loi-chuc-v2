@@ -8,6 +8,7 @@ Gói đóng gói chatbot và plan 14 ngày cho kênh TikTok @ha.hay.hoi0, cập 
 - `dac-ta-chatbot-v2.md`: đặc tả đầy đủ và căn cứ dữ liệu kênh.
 - `lich-dang-14-ngay.md`: 42 video từ 28/12/2026 đến 10/01/2027, ba video mỗi ngày lúc 06:00, 12:00 và 19:30.
 - `video-log.md`: nhật ký bảy video đầu, video đã sản xuất và mẫu ghi số liệu.
+- `ngan-hang-y-tuong-loi-chuc.md`: tám trục ý chúc, năm cách mở đầu và quy tắc chống lặp trong chín video gần nhất.
 - `TRANG-THAI.md`: ô đã làm và ô tiếp theo, dùng để tránh sản xuất trùng khi chuyển tài khoản.
 - `prompt-kich-hoat.txt`: câu lệnh dán vào tài khoản Muse khác để cài đặt từ repo.
 - `box-video-2026-12-28-0600.md`: box của video đầu tiên đã sản xuất.
@@ -34,7 +35,5 @@ Sau mỗi video, cập nhật `video-log.md` và `TRANG-THAI.md` trên GitHub. C
 - Hook và câu đầu gọi đúng người nhận, không dùng hook chung như “TA LÀ THẦN TÀI”.
 - Lời thoại 40–45 từ, video khoảng 12–13 giây, một CTA duy nhất.
 - CTA theo dõi khoảng 70%, gửi đúng người 15%, lưu lại 10%, bình luận thật 5%.
+- Ba video cùng ngày phải khác trục ý chúc, hình ảnh đời sống và cách mở đầu; cụm sáo mòn như “ăn ngon, ngủ yên” chỉ dùng tối đa một lần trong chín video.
 - Không hứa chắc chắn tài lộc, sức khỏe hay thành công, không dọa xui, không mồi tương tác. Giữ nhãn nội dung AI trên TikTok.
-
-## Prompt
-Hãy đọc toàn bộ repo này, gồm README.md, SKILL.md, skill.yaml, dac-ta-chatbot-v2.md, lich-dang-14-ngay.md, video-log.md và TRANG-THAI.md. Cài SKILL.md và skill.yaml thành custom skill tao_video_loi_chuc, lưu lịch và nhật ký đúng đường dẫn trong README, tôn trọng TRANG-THAI.md để không làm trùng. Sau đó xác nhận ô tiếp theo là ngày giờ nào và hook là gì. Chưa sản xuất cho đến khi tôi chat “Tạo video lời chúc”.

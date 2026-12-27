@@ -25,3 +25,10 @@ Cập nhật lần cuối: 27/12/2026. Số liệu công khai kiểm tra khoản
 | Ngày giờ đăng | Chủ đề / hook | Nhân vật | Mở đầu | CTA | File | Xem 24h | Xem 72h | Xem TB | Xem hết | Thích | Bình luận | Lưu | Chia sẻ | Follower mới | Follower/xem |
 |---|---|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Dự kiến 28/12/2026 06:00, đã sản xuất, chưa đăng | GỬI NGƯỜI CON XA NHÀ CUỐI NĂM | Thần Tài | Con xa nhà cuối năm | Theo dõi, sáng mai chúc người lo lương thưởng | than-tai/2026-12-28-con-xa-nha/than-tai-con-xa-nha-cuoi-nam-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Dự kiến 28/12/2026 12:00, đã sản xuất, chưa đăng | GỬI NGƯỜI ĂN TRƯA MỘT MÌNH XA NHÀ | Thần Tài | Con ăn trưa một mình xa nhà | Theo dõi, 19:30 hôm nay chúc người tan làm muộn | than-tai/2026-12-28-1200-an-trua-mot-minh/than-tai-an-trua-mot-minh-xa-nha-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Dự kiến 28/12/2026 19:30, đã sản xuất, chưa đăng | GỬI NGƯỜI VỪA TAN LÀM MUỘN | Bà Chúa Tài Lộc | Con vừa tan làm muộn | Theo dõi, 06:00 ngày mai chúc người lo lương thưởng | than-tai/2026-12-28-1930-tan-lam-muon/ba-chua-tai-loc-tan-lam-muon-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+
+
+## Chống lặp ý
+
+Ba video dự kiến ngày 28/12/2026 đều dùng trục sức khỏe/thân tâm với cụm ăn ngon, ngủ yên hoặc nghỉ yên và hình ảnh bữa ăn/giấc ngủ. Từ video tiếp theo, ghi thêm trục ý chúc, hình ảnh chính và cụm từ đã dùng; áp dụng quy tắc không lặp trong chín video gần nhất theo `ngan-hang-y-tuong-loi-chuc.md`.

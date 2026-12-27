@@ -18,6 +18,8 @@
 
 - Chọn một đối tượng, một hoàn cảnh và một hình ảnh kết quả cụ thể cho mỗi video. Không lặp chủ đề, hook, mở đầu và CTA của video ngay trước nếu người dùng không yêu cầu.
 
+- Đọc ngân hàng ý tưởng tại `~/workspace/your_files/ngan-hang-y-tuong-loi-chuc.md` trước khi viết. Ba video trong cùng một ngày phải khác nhau về trục ý chúc chính, hình ảnh đời sống chính và cách mở đầu. Trong chín video gần nhất, không lặp trục ý chúc chính, hình ảnh chính, cụm từ chúc chính hoặc mẫu mở đầu.
+
 ## Viết hook, lời thoại và CTA
 
 - Viết hook chữ phía trên video theo mẫu gọi đúng người nhận, chẳng hạn “GỬI NGƯỜI LUÔN LO CHO CHA MẸ”. Không dùng hook chung như “TA LÀ THẦN TÀI”.
@@ -27,6 +29,10 @@
 - Viết lời thoại tiếng Việt 40 đến 45 từ gồm CTA, đọc tự nhiên trong khoảng 12 đến 13 giây. Đếm từ trước khi tạo voice.
 
 - Dùng công thức người nhận và hoàn cảnh, lời chúc chính cụ thể, hình ảnh kết quả nhìn thấy được, rồi một CTA duy nhất.
+
+- Chọn một trục ý chúc chính trong tám trục tiền bạc cụ thể, công việc và cơ hội, gia đình và kết nối, sức khỏe và thân tâm, tinh thần và buông lo, quan hệ và quý nhân, nhà cửa và đời sống, may mắn đúng thời điểm; chỉ thêm tối đa một trục phụ khác nhóm. Lời chúc phải có ít nhất hai chi tiết cụ thể như một vật, hành động, thời điểm, khoản tiền, việc cần giải quyết hoặc người liên quan.
+
+- Cụm sáo mòn như “ăn ngon, ngủ yên”, “bình an”, “nhẹ lòng”, “tài lộc dồi dào”, “vạn sự như ý” và “tiền vào như nước” chỉ dùng tối đa một lần trong chín video và không lặp trong cùng một ngày. Nếu thay người nhận bằng nhóm khác mà lời thoại vẫn hợp nguyên vẹn, viết lại vì quá chung.
 
 - Phân bổ CTA khoảng 70% theo dõi series, 15% gửi đúng người, 10% lưu lại và 5% bình luận thật. CTA theo dõi phải nêu chủ đề hoặc thời điểm của video tiếp theo và không lặp nguyên văn ở các video liên tiếp.
 
@@ -60,7 +66,7 @@
 
 - Bàn giao file video kèm khung giờ đăng, hook, lời thoại và số từ, caption, 3 đến 5 hashtag và bình luận ghim. Nhắc người dùng giữ nhãn nội dung AI theo quy định của TikTok.
 
-- Ghi mỗi video vào `~/workspace/than-tai/video-log.md` với ngày giờ đăng, chủ đề, nhân vật, hook, mở đầu, CTA và file. Bổ sung số liệu sau 24 giờ và 72 giờ gồm lượt xem, xem trung bình, xem hết, thích, bình luận, lưu, chia sẻ và follower mới.
+- Ghi mỗi video vào `~/workspace/than-tai/video-log.md` với ngày giờ đăng, chủ đề, nhân vật, hook, mở đầu, trục ý chúc, hình ảnh chính, cụm từ đã dùng, CTA và file. Bổ sung số liệu sau 24 giờ và 72 giờ gồm lượt xem, xem trung bình, xem hết, thích, bình luận, lưu, chia sẻ và follower mới.
 
 - So sánh các video cùng khung giờ và cùng độ tuổi. Ưu tiên follower trên lượt xem và thời gian xem trung bình hơn lượt xem đơn thuần.
 

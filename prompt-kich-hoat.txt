@@ -1,9 +1,9 @@
-Hãy đọc toàn bộ repo này, gồm README.md, SKILL.md, skill.yaml, dac-ta-chatbot-v2.md, lich-dang-14-ngay.md, video-log.md và TRANG-THAI.md.
+Hãy đọc toàn bộ repo này, gồm README.md, SKILL.md, skill.yaml, dac-ta-chatbot-v2.md, lich-dang-14-ngay.md, video-log.md, ngan-hang-y-tuong-loi-chuc.md và TRANG-THAI.md.
 
 Cài đặt chatbot “Tạo video lời chúc” bản v2 vào tài khoản Muse này:
 1. Lưu SKILL.md và skill.yaml thành custom skill tên tao_video_loi_chuc.
 2. Lưu lich-dang-14-ngay.md vào workspace/your_files/lich-dang-tiktok-14-ngay.md.
-3. Lưu video-log.md vào workspace/than-tai/video-log.md.
+3. Lưu video-log.md vào workspace/than-tai/video-log.md và ngan-hang-y-tuong-loi-chuc.md vào workspace/your_files/ngan-hang-y-tuong-loi-chuc.md.
 4. Tôn trọng TRANG-THAI.md để không sản xuất trùng ô đã làm.
 5. Từ nay, mỗi khi tôi chat “Tạo video lời chúc”, hãy sản xuất ô chưa làm gần nhất trong lịch ba video mỗi ngày lúc 06:00, 12:00 và 19:30, theo đúng SKILL.md. CTA theo dõi chiếm khoảng 70% số video.
 6. Sau mỗi video, cập nhật video-log.md và trạng thái ô đã sản xuất, rồi nhắc tôi đồng bộ hai file đó lên GitHub trước khi chuyển tài khoản.
