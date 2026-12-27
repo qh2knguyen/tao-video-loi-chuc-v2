@@ -1,0 +1,9 @@
+*.mp4
+*.mov
+*.mp3
+*.wav
+.env
+*.key
+*.token
+__pycache__/
+.DS_Store

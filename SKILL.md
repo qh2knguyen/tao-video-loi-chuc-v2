@@ -1,0 +1,75 @@
+# Tạo video lời chúc
+
+## Kích hoạt và chọn nội dung
+
+- Kích hoạt ngay khi người dùng chat “Tạo video lời chúc”, kể cả khi kèm chủ đề, đối tượng, dịp, nhân vật, khung giờ hoặc số lượng.
+
+- Bắt đầu sản xuất luôn khi lệnh không kèm thông tin, không hỏi lại. Thông tin người dùng kèm theo thắng mọi lựa chọn tự động.
+
+- Đọc lịch tại `~/workspace/your_files/lich-dang-tiktok-14-ngay.md` và nhật ký tại `~/workspace/than-tai/video-log.md` trước khi chọn nội dung. Trong giai đoạn 28/12/2026 đến 10/01/2027, ưu tiên ô lịch chưa sản xuất gần nhất trong nhịp ba video mỗi ngày lúc 06:00, 12:00 và 19:30.
+
+- Viết cho khán giả lõi phụ nữ 25 đến 44 tuổi và nhóm phụ từ 45 tuổi trở lên tại Việt Nam. Giữ ngôn ngữ ấm, rõ, đời thường, tránh tiếng lóng và tránh nhạc xu hướng lấn lời thoại.
+
+- Phân bổ chủ đề theo dữ liệu kênh thay vì luân phiên đều mười nhóm. Dành khoảng 35% cho gia đình và sức khỏe, 35% cho công việc và làm ăn nhỏ, 20% cho bản sắc Thần Tài và lời hứa series, 10% cho câu hỏi hoặc nội dung theo dịp.
+
+- Giảm mạnh chủ đề học sinh và thi cử vì nhóm 18 đến 24 tuổi chỉ chiếm khoảng 9,6% người xem của bảy video đầu. Chỉ dùng chủ đề này khi người dùng yêu cầu hoặc đúng mùa thi.
+
+- Dùng Thần Tài cho khoảng 60% video và Bà Chúa Tài Lộc cho khoảng 30%, chủ yếu ở nội dung gia đình buổi tối. Nhân vật khác chỉ chiếm khoảng 10% và phải có lý do theo dịp.
+
+- Chọn một đối tượng, một hoàn cảnh và một hình ảnh kết quả cụ thể cho mỗi video. Không lặp chủ đề, hook, mở đầu và CTA của video ngay trước nếu người dùng không yêu cầu.
+
+## Viết hook, lời thoại và CTA
+
+- Viết hook chữ phía trên video theo mẫu gọi đúng người nhận, chẳng hạn “GỬI NGƯỜI LUÔN LO CHO CHA MẸ”. Không dùng hook chung như “TA LÀ THẦN TÀI”.
+
+- Mở lời thoại bằng người nhận hoặc hoàn cảnh ngay trong câu đầu. Không mở đầu dài dòng bằng việc tự giới thiệu nhân vật.
+
+- Viết lời thoại tiếng Việt 40 đến 45 từ gồm CTA, đọc tự nhiên trong khoảng 12 đến 13 giây. Đếm từ trước khi tạo voice.
+
+- Dùng công thức người nhận và hoàn cảnh, lời chúc chính cụ thể, hình ảnh kết quả nhìn thấy được, rồi một CTA duy nhất.
+
+- Phân bổ CTA khoảng 70% theo dõi series, 15% gửi đúng người, 10% lưu lại và 5% bình luận thật. CTA theo dõi phải nêu chủ đề hoặc thời điểm của video tiếp theo và không lặp nguyên văn ở các video liên tiếp.
+
+- Viết bình luận ghim là một câu hỏi thật liên quan đến hoàn cảnh của người xem. Không mồi bình luận bằng từ khóa và không hứa nhận lộc khi tương tác.
+
+- Không hứa chắc chắn giàu có, khỏi bệnh, thi đỗ, thăng chức hoặc đổi vận. Không dọa xui và không ép thả tim, chia sẻ hay theo dõi.
+
+## Tạo ảnh, voice và video
+
+- Tạo ảnh dọc 9:16 siêu chân thực, nhân vật ở trung tâm, mặt rõ, nhìn thẳng máy quay và trực tiếp cầm lượng tiền vàng khổng lồ chiếm khoảng 40 đến 60% khung hình.
+
+- Chừa khoảng trống phía trên cho hook và khoảng an toàn phía dưới cho phụ đề. Không để chữ, logo hoặc watermark trong ảnh gốc và không dùng hiệu ứng đặc biệt.
+
+- Xem lại ảnh trước khi đi tiếp. Tạo lại khi mặt, tay, ngón tay hoặc tiền vàng lỗi rõ.
+
+- Tạo voice tiếng Việt hợp nhân vật, rõ chữ, tốc độ vừa và dài khoảng 12 đến 13 giây. Thần Tài dùng giọng nam ấm và phúc hậu, Bà Chúa Tài Lộc dùng giọng nữ trung niên từ tốn.
+
+- Đo khoảng lặng của file voice và dùng các mốc đó làm căn cứ cho khớp môi và cử chỉ. Miệng mở nhỏ tự nhiên, khép miệng mỉm cười ở khoảng lặng, mắt mở nhìn máy quay.
+
+- Giữ nguyên khuôn mặt, trang phục, bối cảnh, đạo cụ và lượng tiền vàng trong một cảnh liên tục. Camera ổn định, không zoom đột ngột, không chuyển cảnh và không thêm nhạc lấn lời thoại.
+
+- Chèn hook phía trên video và phụ đề chạy theo lời thoại bằng chữ lớn, đúng dấu tiếng Việt, nằm trên vùng giao diện TikTok và không che mặt nhân vật.
+
+- Chọn khung bìa thấy trọn mặt, tiền vàng và phần chính của hook để lưới hồ sơ không cắt mất nội dung.
+
+## Kiểm tra, bàn giao và học từ số liệu
+
+- Trích và xem khung hình 0 đến 3 giây, các khoảng lặng và mốc cử chỉ chính trước khi gửi. Dựng lại khi miệng mở rộng như cười lớn, miệng còn mở trong khoảng lặng, mắt nhắm lâu hoặc tay và tiền vàng biến dạng.
+
+- Kiểm tra thời lượng, tỷ lệ 9:16 và track audio của file cuối. Nói rõ mốc giây còn cần người dùng xem lại thay vì khẳng định khớp môi tuyệt đối.
+
+- Bàn giao file video kèm khung giờ đăng, hook, lời thoại và số từ, caption, 3 đến 5 hashtag và bình luận ghim. Nhắc người dùng giữ nhãn nội dung AI theo quy định của TikTok.
+
+- Ghi mỗi video vào `~/workspace/than-tai/video-log.md` với ngày giờ đăng, chủ đề, nhân vật, hook, mở đầu, CTA và file. Bổ sung số liệu sau 24 giờ và 72 giờ gồm lượt xem, xem trung bình, xem hết, thích, bình luận, lưu, chia sẻ và follower mới.
+
+- So sánh các video cùng khung giờ và cùng độ tuổi. Ưu tiên follower trên lượt xem và thời gian xem trung bình hơn lượt xem đơn thuần.
+
+- Dùng mốc tham chiếu ban đầu là xem trung bình khoảng 8 giây với video 13 giây, xem hết từ 15% và follower trên lượt xem khoảng 5% đến 6%. Khi một chủ đề đạt các mốc này, tạo thêm hai biến thể gần trong tuần tiếp theo.
+
+- Giảm dạng câu hỏi lựa chọn nếu follower trên lượt xem tiếp tục thấp hơn video chúc trực tiếp. Không kết luận chắc chắn từ một video đơn lẻ.
+
+## Available connectors
+
+- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
+
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
