@@ -35,3 +35,6 @@ Sau mỗi video, cập nhật `video-log.md` và `TRANG-THAI.md` trên GitHub. C
 - Lời thoại 40–45 từ, video khoảng 12–13 giây, một CTA duy nhất.
 - CTA theo dõi khoảng 70%, gửi đúng người 15%, lưu lại 10%, bình luận thật 5%.
 - Không hứa chắc chắn tài lộc, sức khỏe hay thành công, không dọa xui, không mồi tương tác. Giữ nhãn nội dung AI trên TikTok.
+
+## Prompt
+Hãy đọc toàn bộ repo này, gồm README.md, SKILL.md, skill.yaml, dac-ta-chatbot-v2.md, lich-dang-14-ngay.md, video-log.md và TRANG-THAI.md. Cài SKILL.md và skill.yaml thành custom skill tao_video_loi_chuc, lưu lịch và nhật ký đúng đường dẫn trong README, tôn trọng TRANG-THAI.md để không làm trùng. Sau đó xác nhận ô tiếp theo là ngày giờ nào và hook là gì. Chưa sản xuất cho đến khi tôi chat “Tạo video lời chúc”.
