@@ -1,6 +1,6 @@
 # Chatbot tạo video lời chúc v2
 
-Gói đóng gói chatbot và plan 14 ngày cho kênh TikTok @ha.hay.hoi0, cập nhật ngày 29/12/2026.
+Gói đóng gói chatbot và plan 14 ngày cho kênh TikTok, cập nhật ngày 29/12/2026.
 
 ## Nội dung gói
 
@@ -37,5 +37,5 @@ Sau mỗi video, cập nhật `video-log.md`, `TRANG-THAI.md` và file `box-vide
 - Lời thoại 40–45 từ, video khoảng 12–13 giây, một CTA duy nhất.
 - CTA theo dõi khoảng 70%, gửi đúng người 15%, lưu lại 10%, bình luận thật 5%.
 - Ba video cùng ngày phải khác trục ý chúc, hình ảnh đời sống và cách mở đầu; cụm sáo mòn như “ăn ngon, ngủ yên” chỉ dùng tối đa một lần trong chín video.
-- Format chữ đã duyệt ngày 28/12/2026: hook trong banner đỏ sẫm bo góc lớn, viền vàng mỏng, gần trọn chiều rộng ở sát phía trên, chữ vàng in hoa đậm căn giữa tối đa hai dòng; phụ đề trong hộp đen/nâu đen bán trong suốt bo góc nhẹ, gần trọn chiều rộng ở phần dưới trên vùng khay vàng, chữ trắng đậm căn giữa tối đa hai dòng mỗi cụm, chạy theo nhịp voice. Ảnh mẫu ở `format-mau/`; không đưa giờ, pin hay nút tạm dừng trong ảnh chụp màn hình mẫu vào video.
+- Format chữ đã duyệt ngày 28/12/2026: hook trong banner đỏ sẫm bo góc lớn, viền vàng mỏng, gần trọn chiều rộng ở sát phía trên, chữ vàng in hoa đậm căn giữa tối đa hai dòng; phụ đề trong hộp đen/nâu đen bán trong suốt bo góc nhẹ, gần trọn chiều rộng ở phần dưới trên vùng khay vàng, chữ trắng đậm căn giữa tối đa hai dòng mỗi cụm, chạy theo nhịp voice; chiều cao hộp đen tự co theo số dòng của từng cụm, cụm một dòng thấp hơn rõ rệt so với cụm hai dòng. Ảnh mẫu ở `format-mau/`; không đưa giờ, pin hay nút tạm dừng trong ảnh chụp màn hình mẫu vào video.
 - Không hứa chắc chắn tài lộc, sức khỏe hay thành công, không dọa xui, không mồi tương tác. Giữ nhãn nội dung AI trên TikTok.

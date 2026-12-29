@@ -58,7 +58,7 @@
 
 - Hook: một banner ngang gần trọn chiều rộng ở sát phía trên khung hình, nền đỏ sẫm, bo góc lớn, viền vàng mỏng; chữ vàng, in hoa toàn bộ, đậm, căn giữa, tối đa hai dòng, đúng dấu tiếng Việt, đủ lớn để đọc ngay ở khung đầu tiên và không che mặt nhân vật.
 
-- Phụ đề chạy theo lời thoại: hộp ngang gần trọn chiều rộng ở phần dưới khung hình, chồng lên vùng khay/tiền vàng nhưng nằm trên vùng giao diện TikTok và không che mặt; nền đen hoặc nâu đen bán trong suốt, bo góc nhẹ; chữ trắng, đậm, căn giữa, tối đa hai dòng mỗi cụm, đúng dấu tiếng Việt, giữ dấu câu, chia cụm theo nhịp nói và khoảng lặng của voice. Không dùng chữ phụ đề nhỏ, chữ chạy một dòng dài, nền đặc che kín tiền vàng, logo hay watermark.
+- Phụ đề chạy theo lời thoại: hộp ngang gần trọn chiều rộng ở phần dưới khung hình, chồng lên vùng khay/tiền vàng nhưng nằm trên vùng giao diện TikTok và không che mặt; nền đen hoặc nâu đen bán trong suốt, bo góc nhẹ; chữ trắng, đậm, căn giữa, tối đa hai dòng mỗi cụm, đúng dấu tiếng Việt, giữ dấu câu, chia cụm theo nhịp nói và khoảng lặng của voice. Chiều cao hộp đen phải tự co theo số dòng của từng cụm (cụm một dòng thấp hơn rõ rệt so với cụm hai dòng, chỉ chừa padding vừa đủ quanh chữ), giữ nguyên tâm hộp để chữ không nhảy vị trí; không dùng chiều cao cố định của hộp hai dòng cho cụm một dòng. Không dùng chữ phụ đề nhỏ, chữ chạy một dòng dài, nền đặc che kín tiền vàng, logo hay watermark.
 
 - Chọn khung bìa thấy trọn mặt, tiền vàng và phần chính của hook để lưới hồ sơ không cắt mất nội dung.
 

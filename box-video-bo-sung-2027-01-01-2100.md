@@ -1,6 +1,5 @@
 # BOX VIDEO BỔ SUNG — 01/01/2027 21:00 (gợi ý đăng thử, ngoài lịch chính 42 video)
 
-- Kênh: @ha.hay.hoi0
 - Nhân vật: Thần Tài
 - Hook: GỬI NGƯỜI SẮP BẮT ĐẦU MỘT VIỆC MỚI
 - File hoàn chỉnh: than-tai-bat-dau-viec-moi-hoan-chinh.mp4 (720x1280, 13,10 giây gồm 0,4 giây giữ khung cuối; voice 12,68 giây)

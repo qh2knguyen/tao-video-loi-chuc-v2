@@ -83,13 +83,27 @@ def make_hook(lines, path):
     img.crop((10, 14, 710, 170)).save(path)
 
 def make_sub(lines, path):
+    """Subtitle PNG cropped to its box; returns the box top y.
+
+    Box height auto-fits the number of lines (1 line is much shorter
+    than 2 lines) instead of always using the two-line height, so a
+    one-line cue does not leave a large empty black area. The box
+    stays centred on the same point, so the text does not jump.
+    """
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    box = (22, 942, 698, 1092)
-    d.rounded_rectangle(box, radius=20, fill=(0, 0, 0, 168))
     font, _ = fit_font(d, lines, FONT_BOLD, 43, 640)
-    draw_centered(d, lines, font, box, (255, 255, 255, 255), line_gap=8, stroke=1)
-    img.crop((22, 942, 698, 1092)).save(path)
+    ascent, descent = font.getmetrics()
+    line_gap = 8
+    text_h = (ascent + descent) * len(lines) + line_gap * (len(lines) - 1)
+    box_h = text_h + 24  # vertical padding; 2 lines = 150px as before, 1 line shrinks
+    cy = 1017
+    y0 = round(cy - box_h / 2)
+    box = (22, y0, 698, y0 + box_h)
+    d.rounded_rectangle(box, radius=20, fill=(0, 0, 0, 168))
+    draw_centered(d, lines, font, box, (255, 255, 255, 255), line_gap=line_gap, stroke=1)
+    img.crop(box).save(path)
+    return y0
 
 def main():
     folder, clean, voice, output, total = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4], float(sys.argv[5])
@@ -101,19 +115,19 @@ def main():
     cue_pngs = []
     for i, (a, b, lines) in enumerate(spec["cues"]):
         p = os.path.join(overlay_dir, f"sub-{i:02d}.png")
-        make_sub(lines, p)
-        cue_pngs.append((a, min(b, total), p))
+        y0 = make_sub(lines, p)
+        cue_pngs.append((a, min(b, total), p, y0))
 
     inputs = ["-i", clean, "-i", voice, "-loop", "1", "-t", str(total), "-i", hook_png]
-    for _, _, p in cue_pngs:
+    for _, _, p, _ in cue_pngs:
         inputs += ["-loop", "1", "-t", str(total), "-i", p]
     # video pad to total, then hook overlay, then each subtitle overlay in its window
     filters = [f"[0:v]tpad=stop_mode=clone:stop_duration=1,trim=0:{total},setpts=PTS-STARTPTS[base]",
                "[base][2:v]overlay=10:14[v0]"]
     prev = "v0"
-    for i, (a, b, _) in enumerate(cue_pngs):
+    for i, (a, b, _, y0) in enumerate(cue_pngs):
         out = f"v{i+1}"
-        filters.append(f"[{prev}][{3+i}:v]overlay=22:942:enable='between(t,{a},{b})'[{out}]")
+        filters.append(f"[{prev}][{3+i}:v]overlay=22:{y0}:enable='between(t,{a},{b})'[{out}]")
         prev = out
     filters.append(f"[{prev}]format=yuv420p[vout]")
     filters.append(f"[1:a]apad=whole_dur={total}[aout]")

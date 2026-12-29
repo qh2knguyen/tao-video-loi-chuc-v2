@@ -1,4 +1,4 @@
-# Lịch đăng TikTok 14 ngày — @ha.hay.hoi0
+# Lịch đăng TikTok 14 ngày
 
 **Giai đoạn:** Thứ Hai 28/12/2026 đến Chủ Nhật 10/01/2027  
 **Nhịp đăng:** 3 video/ngày, lúc 06:00, 12:00 và 19:30 (Asia/Bangkok), tổng 42 video  

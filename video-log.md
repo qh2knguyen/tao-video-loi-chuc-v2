@@ -1,4 +1,4 @@
-# Nhật ký video lời chúc — @ha.hay.hoi0
+# Nhật ký video lời chúc
 
 Cập nhật lần cuối: 29/12/2026. Số liệu công khai của bảy video đầu kiểm tra khoảng 19:15 ngày 27/12/2026 và có thể đã thay đổi.
 

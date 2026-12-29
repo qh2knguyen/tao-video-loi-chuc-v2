@@ -1,6 +1,5 @@
 # BOX VIDEO BỔ SUNG — 29/12/2026 21:00 (gợi ý đăng thử, ngoài lịch chính 42 video)
 
-- Kênh: @ha.hay.hoi0
 - Nhân vật: Thần Tài
 - Hook: GỬI NGƯỜI CHĂM CHỈ MÀ VẪN CHƯA DƯ DẢ
 - File hoàn chỉnh: than-tai-cham-chi-chua-du-da-hoan-chinh.mp4 (720x1280, 13,40 giây gồm 0,4 giây giữ khung cuối; voice 12,99 giây)

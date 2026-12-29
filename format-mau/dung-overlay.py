@@ -55,9 +55,22 @@ def render(hook_lines, sub_lines):
     font, _ = fit_font(hook_lines, 640, 54)
     draw_centered(d, hook_lines, font, W / 2, 102, 14, HOOK_TEXT)
     # Subtitle box: near-full width over the tray area, above TikTok UI.
-    d.rounded_rectangle([18, 928, W - 18, 1082], radius=24, fill=SUB_BG)
+    # Height auto-fits the number of lines (1 line is much shorter than
+    # 2 lines) instead of always using the two-line height, so a
+    # one-line cue does not leave a large empty black area. The box
+    # stays centred on the same point, so the text does not jump.
     font, _ = fit_font(sub_lines, 628, 46)
-    draw_centered(d, sub_lines, font, W / 2, 1005, 10, SUB_TEXT)
+    line_gap = 10
+    text_h = sum(
+        d.textbbox((0, 0), line, font=font)[3]
+        - d.textbbox((0, 0), line, font=font)[1]
+        for line in sub_lines
+    ) + line_gap * (len(sub_lines) - 1)
+    box_h = text_h + 36  # vertical padding, top + bottom
+    cy = 1005
+    d.rounded_rectangle([18, cy - box_h / 2, W - 18, cy + box_h / 2],
+                        radius=24, fill=SUB_BG)
+    draw_centered(d, sub_lines, font, W / 2, cy, line_gap, SUB_TEXT)
     return img
 
 
