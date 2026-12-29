@@ -35,7 +35,7 @@ Sau mỗi video, cập nhật `video-log.md`, `TRANG-THAI.md` và file `box-vide
 - Thần Tài khoảng 60% video, Bà Chúa Tài Lộc khoảng 30%, nhân vật khác khoảng 10%.
 - Hook và câu đầu gọi đúng người nhận, không dùng hook chung như “TA LÀ THẦN TÀI”.
 - Lời thoại 40–45 từ, video khoảng 12–13 giây, một CTA duy nhất.
-- CTA theo dõi khoảng 70%, gửi đúng người 15%, lưu lại 10%, bình luận thật 5%.
+- CTA luân phiên bốn mục đích theo dõi, bình luận, gửi lời chúc và lưu lại theo chu kỳ hai ngày; theo dõi chiếm khoảng 50%, ba loại còn lại mỗi loại khoảng 17%, không nêu thời gian hay nội dung của video tiếp theo.
 - Ba video cùng ngày phải khác trục ý chúc, hình ảnh đời sống và cách mở đầu; cụm sáo mòn như “ăn ngon, ngủ yên” chỉ dùng tối đa một lần trong chín video.
 - Format chữ đã duyệt ngày 28/12/2026: hook trong banner đỏ sẫm bo góc lớn, viền vàng mỏng, gần trọn chiều rộng ở sát phía trên, chữ vàng in hoa đậm căn giữa tối đa hai dòng; phụ đề trong hộp đen/nâu đen bán trong suốt bo góc nhẹ, gần trọn chiều rộng ở phần dưới trên vùng khay vàng, chữ trắng đậm căn giữa tối đa hai dòng mỗi cụm, chạy theo nhịp voice; chiều cao hộp đen tự co theo số dòng của từng cụm, cụm một dòng thấp hơn rõ rệt so với cụm hai dòng. Ảnh mẫu ở `format-mau/`; không đưa giờ, pin hay nút tạm dừng trong ảnh chụp màn hình mẫu vào video.
 - Không hứa chắc chắn tài lộc, sức khỏe hay thành công, không dọa xui, không mồi tương tác. Giữ nhãn nội dung AI trên TikTok.

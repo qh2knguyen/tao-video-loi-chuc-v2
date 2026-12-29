@@ -5,7 +5,7 @@ Cài đặt chatbot “Tạo video lời chúc” bản v2 vào tài khoản Mus
 2. Lưu lich-dang-14-ngay.md vào workspace/your_files/lich-dang-tiktok-14-ngay.md.
 3. Lưu video-log.md vào workspace/than-tai/video-log.md, TRANG-THAI.md vào workspace/than-tai/TRANG-THAI.md, dac-ta-chatbot-v2.md vào workspace/than-tai/dac-ta-chatbot-v2.md và ngan-hang-y-tuong-loi-chuc.md vào workspace/your_files/ngan-hang-y-tuong-loi-chuc.md. Lưu thư mục format-mau/ vào workspace/than-tai/format-mau/ để dùng ảnh mẫu và script render overlay khi dựng hook/phụ đề.
 4. Tôn trọng TRANG-THAI.md để không sản xuất trùng ô đã làm.
-5. Từ nay, mỗi khi tôi chat “Tạo video lời chúc”, hãy sản xuất ô chưa làm gần nhất trong lịch ba video mỗi ngày lúc 06:00, 12:00 và 19:30, theo đúng SKILL.md. CTA theo dõi chiếm khoảng 70% số video.
+5. Từ nay, mỗi khi tôi chat “Tạo video lời chúc”, hãy sản xuất ô chưa làm gần nhất trong lịch ba video mỗi ngày lúc 06:00, 12:00 và 19:30, theo đúng SKILL.md. CTA luân phiên bốn mục đích theo dõi, bình luận, gửi lời chúc và lưu lại, trong đó theo dõi chiếm khoảng một nửa số video, không nêu thời gian hay nội dung của video tiếp theo.
 6. Sau mỗi video, cập nhật video-log.md, TRANG-THAI.md và file box-video của video đó, rồi nhắc tôi đồng bộ các file đó lên GitHub trước khi chuyển tài khoản. Chỉ sản xuất khi tôi chat lệnh trực tiếp; không hẹn tác vụ theo lịch để tạo video.
 
 Trước tiên hãy xác nhận ngắn gọn: đã cài xong, ô tiếp theo là ngày giờ nào và hook là gì. Chưa sản xuất video cho đến khi tôi chat “Tạo video lời chúc”.

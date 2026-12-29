@@ -9,7 +9,7 @@
 - Video cha mẹ: 380 lượt xem, xem trung bình 8,6/13,01 giây, 16,56% xem hết, 22 follower mới.
 - Video Thần Tài: 275 lượt xem, xem trung bình 4,6/15,02 giây, 8,96% xem hết, 17 follower mới.
 - Hai video tạo 39/60 follower tại thời điểm kiểm tra 27/12/2026.
-- Kết luận vận hành: giữ Thần Tài làm nhân vật neo, nhưng mở đầu bằng người nhận và hoàn cảnh cụ thể như video cha mẹ; rút thời lượng xuống 12–13 giây; CTA theo dõi phải gắn với chủ đề video tiếp theo.
+- Kết luận vận hành: giữ Thần Tài làm nhân vật neo, nhưng mở đầu bằng người nhận và hoàn cảnh cụ thể như video cha mẹ; rút thời lượng xuống 12–13 giây; CTA luân phiên bốn mục đích theo dõi, bình luận, gửi lời chúc và lưu lại, với theo dõi chiếm một nửa số video, không nêu thời gian hay nội dung của video tiếp theo.
 
 ## Khán giả thực tế của 7 video đầu
 
@@ -26,84 +26,93 @@ Số liệu người xem do chủ kênh cung cấp ngày 27/12/2026, tính trung
 2. Lời thoại 40–45 từ, một chủ đề chính, một CTA duy nhất.
 3. Thần Tài là nhân vật chính; Bà Chúa Tài Lộc dùng chủ yếu cho gia đình/sức khỏe buổi tối.
 4. Phụ đề chạy theo lời thoại đặt trên vùng giao diện TikTok, không che mặt và tiền vàng.
-5. Bình luận ghim đặt câu hỏi thật liên quan đến người nhận, không mồi từ khóa.
+5. Bình luận ghim đi cùng mục đích với CTA của video: CTA bình luận thì ghim câu hỏi thật liên quan đến người nhận, CTA theo dõi, gửi lời chúc hoặc lưu lại thì ghim câu ấm áp cùng mục đích đó, không thêm lời kêu gọi thứ hai và không hứa nhận lộc khi tương tác.
 6. Ghi số liệu sau 24 giờ và 72 giờ: lượt xem, xem trung bình, xem hết, thích, bình luận, lưu, chia sẻ, follower mới và follower/lượt xem.
 7. Mốc tham chiếu từ video thắng: xem trung bình khoảng 8 giây với video 13 giây, xem hết từ 15%, follower/lượt xem khoảng 5–6%.
-8. Ba khung giờ có vai trò khác nhau: 06:00 xây thói quen buổi sáng, 12:00 chạm hoàn cảnh nghỉ trưa, công việc, chi tiêu và bán hàng, 19:30 ưu tiên gia đình. CTA theo dõi chiếm 30/42 video, khoảng 71%; gửi đúng người 6 video, lưu lại 4 video và bình luận thật 2 video.
+8. Ba khung giờ có vai trò khác nhau: 06:00 xây thói quen buổi sáng, 12:00 chạm hoàn cảnh nghỉ trưa, công việc, chi tiêu và bán hàng, 19:30 ưu tiên gia đình. CTA luân phiên bốn loại theo chu kỳ hai ngày: theo dõi chiếm 50% số video, bình luận, gửi lời chúc và lưu lại mỗi loại khoảng 17%; không nêu thời gian hay nội dung của video tiếp theo.
 9. Chống lặp ý: ba video cùng ngày phải khác trục ý chúc chính, hình ảnh đời sống chính và cách mở đầu; trong chín video gần nhất không lặp trục chính, hình ảnh chính, cụm từ chúc chính hoặc mẫu mở đầu. Cụm “ăn ngon, ngủ yên” và các cụm sáo mòn tương tự chỉ dùng tối đa một lần trong chín video. Xem ngân hàng ý tưởng tại `ngan-hang-y-tuong-loi-chuc.md`.
 10. Không hạ chuẩn khớp môi để đủ ba video. Nếu sản xuất không kịp, ưu tiên khung 06:00 rồi 19:30, khung 12:00 là video kiểm chứng bổ sung.
+
+## CTA luân phiên mới (áp dụng từ 30/12/2026)
+
+Không nêu thời gian hay nội dung của video tiếp theo trong CTA. Bốn loại CTA luân phiên theo chu kỳ hai ngày, trong đó CTA theo dõi chiếm một nửa số video: ngày thứ nhất trong chu kỳ là Theo dõi (06:00) – Bình luận (12:00) – Theo dõi (19:30), ngày thứ hai là Gửi lời chúc (06:00) – Theo dõi (12:00) – Lưu lại (19:30), rồi lặp lại. Từ 30/12/2026 đến 10/01/2027 có 36 video: theo dõi 18 video (50%), bình luận 6, gửi lời chúc 6 và lưu lại 6 (mỗi loại khoảng 17%). Mỗi video chỉ có một CTA duy nhất, dài khoảng 7–11 từ, caption và bình luận ghim đi cùng mục đích với CTA trong lời thoại, không thêm lời kêu gọi thứ hai. Không lặp nguyên văn một câu CTA trong chín video gần nhất; luôn chỉnh câu chữ theo người nhận và hoàn cảnh của video.
+
+- **Theo dõi:** “Theo dõi kênh để nhận lời chúc mới mỗi ngày nhé!”; “Ở lại cùng Bà, mỗi ngày nhận một lời chúc ấm lòng nhé!”; “Theo dõi Thần Tài để không bỏ lỡ lời chúc dành cho con nhé!”
+- **Bình luận:** “Con đang mong điều gì nhất, bình luận cho ta biết nhé!”; “Điều gì đang làm con lo nhất, kể Bà nghe nhé!”; hoặc câu ngắn không quá bốn từ khi hợp hoàn cảnh, chẳng hạn “Bình luận: Đón nhận nhé!”
+- **Gửi lời chúc:** “Gửi lời chúc này tới người con thương nhất nhé!”; “Gửi video này cho cha mẹ để cha mẹ ấm lòng nhé!”; “Chia sẻ lời chúc này tới người đang cần nó nhé!” Khi hook đã rõ người nhận, gọi đúng người đó như mẹ, cha, vợ chồng hay người bạn.
+- **Lưu lại:** “Lưu lời chúc này lại, khi mệt con mở nghe nhé!”; “Lưu video này lại, lúc lòng nặng con nghe lại nhé!”; gắn với hoàn cảnh của video như khi tính chi tiêu, trước tuần mới hay lúc cần nghỉ ngơi.
 
 ## Tuần 1
 
 | Ngày | Giờ | Hook trên video | Nhân vật | CTA chính | Mục đích kiểm chứng |
 |---|---:|---|---|---|---|
-| Thứ Hai 28/12 | 06:00 | GỬI NGƯỜI CON XA NHÀ CUỐI NĂM | Thần Tài | Theo dõi, 12:00 hôm nay chúc người ăn trưa một mình xa nhà | Nhân bản cảm xúc gia đình của video cha mẹ |
-| Thứ Hai 28/12 | 12:00 | GỬI NGƯỜI ĂN TRƯA MỘT MÌNH XA NHÀ | Thần Tài | Theo dõi, 19:30 hôm nay chúc người vừa tan làm muộn | Chạm hoàn cảnh nghỉ trưa của người đi làm xa |
-| Thứ Hai 28/12 | 19:30 | GỬI NGƯỜI VỪA TAN LÀM MUỘN | Bà Chúa Tài Lộc | Theo dõi, 06:00 ngày mai chúc người đang lo lương thưởng cuối năm | Kiểm chứng khung tối và CTA lưu |
-| Thứ Ba 29/12 | 06:00 | GỬI NGƯỜI ĐANG LO LƯƠNG THƯỞNG CUỐI NĂM | Thần Tài | Theo dõi, 12:00 hôm nay chúc người đang lo chi tiêu cuối tháng | Chủ đề công việc đúng thời điểm cuối năm |
-| Thứ Ba 29/12 | 12:00 | GỬI NGƯỜI ĐANG LO CHI TIÊU CUỐI THÁNG | Bà Chúa Tài Lộc | Lưu lại nghe khi tính toán chi tiêu | Tài lộc gắn với trách nhiệm gia đình |
-| Thứ Ba 29/12 | 19:30 | GỬI VỢ CHỒNG LO CHO HAI BÊN GIA ĐÌNH | Bà Chúa Tài Lộc | Theo dõi, 06:00 ngày mai chúc người bán hàng chưa chốt đơn hôm nay | Tăng chia sẻ trong gia đình |
-| Thứ Tư 30/12 | 06:00 | GỬI NGƯỜI BÁN HÀNG CHƯA CHỐT ĐƠN HÔM NAY | Thần Tài | Theo dõi, 12:00 hôm nay chúc người mẹ tranh thủ nghỉ trưa | Thu thập nghề để chúc riêng hôm sau |
-| Thứ Tư 30/12 | 12:00 | GỬI NGƯỜI MẸ TRANH THỦ NGHỈ TRƯA | Bà Chúa Tài Lộc | Theo dõi, 19:30 hôm nay chúc người chưa kịp về thăm cha mẹ | Đánh đúng nhóm lõi phụ nữ 25–44 tuổi |
-| Thứ Tư 30/12 | 19:30 | GỬI NGƯỜI CHƯA KỊP VỀ THĂM CHA MẸ | Bà Chúa Tài Lộc | Gửi lời chúc đến cha mẹ | Biến thể gần nhất của video thắng |
-| Thứ Năm 31/12 | 06:00 | GỬI NGƯỜI ĐÃ VẤT VẢ SUỐT NĂM QUA | Thần Tài | Theo dõi, 12:00 hôm nay chúc người làm việc ngày cuối cùng của năm | Động viên cuối năm, tạo lý do quay lại |
-| Thứ Năm 31/12 | 12:00 | GỬI NGƯỜI LÀM VIỆC NGÀY CUỐI CÙNG CỦA NĂM | Thần Tài | Theo dõi, 19:30 hôm nay chúc đêm cuối năm, gửi cả nhà mình | Động viên người đi làm cuối năm |
-| Thứ Năm 31/12 | 19:30 | ĐÊM CUỐI NĂM, GỬI CẢ NHÀ MÌNH | Bà Chúa Tài Lộc | Theo dõi, 06:00 ngày mai chúc người bắt đầu năm mới với nhiều lo toan | Nội dung sum vầy đúng đêm 31/12 |
-| Thứ Sáu 01/01 | 06:00 | GỬI NGƯỜI BẮT ĐẦU NĂM MỚI VỚI NHIỀU LO TOAN | Thần Tài | Theo dõi, 12:00 hôm nay chúc gia đình bên mâm cơm đầu năm | Mở series năm mới |
-| Thứ Sáu 01/01 | 12:00 | GỬI GIA ĐÌNH BÊN MÂM CƠM ĐẦU NĂM | Bà Chúa Tài Lộc | Theo dõi, 19:30 hôm nay chúc cha mẹ một lời chúc đầu năm | Sum vầy ngày đầu năm |
-| Thứ Sáu 01/01 | 19:30 | GỬI CHA MẸ MỘT LỜI CHÚC ĐẦU NĂM | Bà Chúa Tài Lộc | Gửi đến cha mẹ | Chia sẻ gia đình ngày đầu năm |
-| Thứ Bảy 02/01 | 06:00 | GỬI NGƯỜI MỞ HÀNG NGÀY ĐẦU NĂM | Thần Tài | Theo dõi, 12:00 hôm nay chúc người bán hàng online đầu năm | Làm ăn và thu thập chủ đề từ bình luận |
-| Thứ Bảy 02/01 | 12:00 | GỬI NGƯỜI BÁN HÀNG ONLINE ĐẦU NĂM | Thần Tài | Theo dõi, 19:30 hôm nay chúc năm nay con ưu tiên điều gì? | Thu thập nghề và hoàn cảnh bán hàng |
-| Thứ Bảy 02/01 | 19:30 | NĂM NAY CON ƯU TIÊN ĐIỀU GÌ? | Thần Tài | Bình luận lựa chọn thật của con | Kiểm chứng lại dạng câu hỏi với lựa chọn cụ thể |
-| Chủ Nhật 03/01 | 06:00 | GỬI NGƯỜI CHUẨN BỊ TUẦN LÀM VIỆC MỚI | Thần Tài | Theo dõi, 12:00 hôm nay chúc người chuẩn bị cho tuần mới | CTA lưu trước tuần mới |
-| Chủ Nhật 03/01 | 12:00 | GỬI NGƯỜI CHUẨN BỊ CHO TUẦN MỚI | Bà Chúa Tài Lộc | Lưu lại nghe sáng thứ Hai | Chuẩn bị gia đình và công việc tuần mới |
-| Chủ Nhật 03/01 | 19:30 | GỬI NGƯỜI MẸ ĐANG LO CHO CẢ NHÀ | Bà Chúa Tài Lộc | Gửi cho mẹ | Cảm xúc gia đình buổi tối Chủ Nhật |
+| Thứ Hai 28/12 | 06:00 | GỬI NGƯỜI CON XA NHÀ CUỐI NĂM | Thần Tài | Theo dõi kênh nhận lời chúc mỗi ngày (đã sản xuất theo CTA cũ) | Nhân bản cảm xúc gia đình của video cha mẹ |
+| Thứ Hai 28/12 | 12:00 | GỬI NGƯỜI ĂN TRƯA MỘT MÌNH XA NHÀ | Thần Tài | Theo dõi kênh nhận lời chúc mỗi ngày (đã sản xuất theo CTA cũ) | Chạm hoàn cảnh nghỉ trưa của người đi làm xa |
+| Thứ Hai 28/12 | 19:30 | GỬI NGƯỜI VỪA TAN LÀM MUỘN | Bà Chúa Tài Lộc | Theo dõi kênh nhận lời chúc mỗi ngày (đã sản xuất theo CTA cũ) | Kiểm chứng khung tối |
+| Thứ Ba 29/12 | 06:00 | GỬI NGƯỜI ĐANG LO LƯƠNG THƯỞNG CUỐI NĂM | Thần Tài | Theo dõi kênh nhận lời chúc mỗi ngày (đã sản xuất theo CTA cũ) | Chủ đề công việc đúng thời điểm cuối năm |
+| Thứ Ba 29/12 | 12:00 | GỬI NGƯỜI ĐANG LO CHI TIÊU CUỐI THÁNG | Bà Chúa Tài Lộc | Lưu lại nghe khi tính toán chi tiêu (chưa hoàn thành; giữ CTA lưu lại như voice đã tạo) | Tài lộc gắn với trách nhiệm gia đình |
+| Thứ Ba 29/12 | 19:30 | GỬI VỢ CHỒNG LO CHO HAI BÊN GIA ĐÌNH | Bà Chúa Tài Lộc | Theo dõi kênh nhận lời chúc mỗi ngày (đã sản xuất theo CTA cũ) | Tăng chia sẻ trong gia đình |
+| Thứ Tư 30/12 | 06:00 | GỬI NGƯỜI BÁN HÀNG CHƯA CHỐT ĐƠN HÔM NAY | Thần Tài | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Thu thập nghề để chúc riêng hôm sau |
+| Thứ Tư 30/12 | 12:00 | GỬI NGƯỜI MẸ TRANH THỦ NGHỈ TRƯA | Bà Chúa Tài Lộc | Bình luận điều con đang mong hoặc lo nhất | Đánh đúng nhóm lõi phụ nữ 25–44 tuổi |
+| Thứ Tư 30/12 | 19:30 | GỬI NGƯỜI CHƯA KỊP VỀ THĂM CHA MẸ | Bà Chúa Tài Lộc | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Biến thể gần nhất của video thắng |
+| Thứ Năm 31/12 | 06:00 | GỬI NGƯỜI ĐÃ VẤT VẢ SUỐT NĂM QUA | Thần Tài | Gửi lời chúc này tới người con thương | Động viên cuối năm, tạo lý do quay lại |
+| Thứ Năm 31/12 | 12:00 | GỬI NGƯỜI LÀM VIỆC NGÀY CUỐI CÙNG CỦA NĂM | Thần Tài | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Động viên người đi làm cuối năm |
+| Thứ Năm 31/12 | 19:30 | ĐÊM CUỐI NĂM, GỬI CẢ NHÀ MÌNH | Bà Chúa Tài Lộc | Lưu lời chúc này lại để nghe khi cần | Nội dung sum vầy đúng đêm 31/12 |
+| Thứ Sáu 01/01 | 06:00 | GỬI NGƯỜI BẮT ĐẦU NĂM MỚI VỚI NHIỀU LO TOAN | Thần Tài | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Mở series năm mới |
+| Thứ Sáu 01/01 | 12:00 | GỬI GIA ĐÌNH BÊN MÂM CƠM ĐẦU NĂM | Bà Chúa Tài Lộc | Bình luận điều con đang mong hoặc lo nhất | Sum vầy ngày đầu năm |
+| Thứ Sáu 01/01 | 19:30 | GỬI CHA MẸ MỘT LỜI CHÚC ĐẦU NĂM | Bà Chúa Tài Lộc | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Chia sẻ gia đình ngày đầu năm |
+| Thứ Bảy 02/01 | 06:00 | GỬI NGƯỜI MỞ HÀNG NGÀY ĐẦU NĂM | Thần Tài | Gửi lời chúc này tới người con thương | Làm ăn và thu thập chủ đề từ bình luận |
+| Thứ Bảy 02/01 | 12:00 | GỬI NGƯỜI BÁN HÀNG ONLINE ĐẦU NĂM | Thần Tài | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Thu thập nghề và hoàn cảnh bán hàng |
+| Thứ Bảy 02/01 | 19:30 | NĂM NAY CON ƯU TIÊN ĐIỀU GÌ? | Thần Tài | Lưu lời chúc này lại để nghe khi cần | Kiểm chứng lại dạng câu hỏi với lựa chọn cụ thể |
+| Chủ Nhật 03/01 | 06:00 | GỬI NGƯỜI CHUẨN BỊ TUẦN LÀM VIỆC MỚI | Thần Tài | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Chuẩn bị trước tuần mới |
+| Chủ Nhật 03/01 | 12:00 | GỬI NGƯỜI CHUẨN BỊ CHO TUẦN MỚI | Bà Chúa Tài Lộc | Bình luận điều con đang mong hoặc lo nhất | Chuẩn bị gia đình và công việc tuần mới |
+| Chủ Nhật 03/01 | 19:30 | GỬI NGƯỜI MẸ ĐANG LO CHO CẢ NHÀ | Bà Chúa Tài Lộc | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Cảm xúc gia đình buổi tối Chủ Nhật |
 
 ## Tuần 2
 
 | Ngày | Giờ | Hook trên video | Nhân vật | CTA chính | Mục đích kiểm chứng |
 |---|---:|---|---|---|---|
-| Thứ Hai 04/01 | 06:00 | GỬI NGƯỜI ĐI LÀM NGÀY ĐẦU TUẦN | Thần Tài | Theo dõi, 12:00 hôm nay chúc người làm việc mà lòng lo cho nhà | Xây thói quen xem buổi sáng |
-| Thứ Hai 04/01 | 12:00 | GỬI NGƯỜI LÀM VIỆC MÀ LÒNG LO CHO NHÀ | Thần Tài | Theo dõi, 19:30 hôm nay chúc người mẹ vừa đi làm vừa lo cho nhà | Kết hợp công việc và gia đình |
-| Thứ Hai 04/01 | 19:30 | GỬI NGƯỜI MẸ VỪA ĐI LÀM VỪA LO CHO NHÀ | Bà Chúa Tài Lộc | Theo dõi, 06:00 ngày mai chúc chủ quán nhỏ đang lo chi phí | Đánh đúng nhóm lõi phụ nữ 25–44 tuổi |
-| Thứ Ba 05/01 | 06:00 | GỬI CHỦ QUÁN NHỎ ĐANG LO CHI PHÍ | Thần Tài | Theo dõi, 12:00 hôm nay chúc người phụ nữ lo chi tiêu gia đình | Làm ăn với hoàn cảnh cụ thể hơn video trước |
-| Thứ Ba 05/01 | 12:00 | GỬI NGƯỜI PHỤ NỮ LO CHI TIÊU GIA ĐÌNH | Bà Chúa Tài Lộc | Theo dõi, 19:30 hôm nay chúc người cha ít nói nhưng luôn lo | Đánh đúng khán giả lõi và trách nhiệm chi tiêu |
-| Thứ Ba 05/01 | 19:30 | GỬI NGƯỜI CHA ÍT NÓI NHƯNG LUÔN LO | Bà Chúa Tài Lộc | Gửi cho cha | Mở rộng chủ đề gia đình sang người cha |
-| Thứ Tư 06/01 | 06:00 | GỬI NGƯỜI LÀM VIỆC XA GIA ĐÌNH | Thần Tài | Theo dõi, 12:00 hôm nay chúc người con gọi điện về nhà giờ nghỉ trưa | Kết hợp công việc và gia đình |
-| Thứ Tư 06/01 | 12:00 | GỬI NGƯỜI CON GỌI ĐIỆN VỀ NHÀ GIỜ NGHỈ TRƯA | Bà Chúa Tài Lộc | Theo dõi, 19:30 hôm nay chúc người đang chăm cha mẹ ở quê | Biến thể gia đình của video thắng |
-| Thứ Tư 06/01 | 19:30 | GỬI NGƯỜI ĐANG CHĂM CHA MẸ Ở QUÊ | Bà Chúa Tài Lộc | Gửi cho người đang chăm cha mẹ | Biến thể trực tiếp của nhóm thắng |
-| Thứ Năm 07/01 | 06:00 | GỬI NGƯỜI BÁN HÀNG ONLINE CHỜ ĐƠN | Thần Tài | Theo dõi, 12:00 hôm nay chúc người bán hàng ở chợ | Đối tượng làm ăn cụ thể |
-| Thứ Năm 07/01 | 12:00 | GỬI NGƯỜI BÁN HÀNG Ở CHỢ | Ông Địa Phát Tài | Theo dõi, 19:30 hôm nay chúc người đang mệt mà vẫn cố gắng | Làm ăn nhỏ gần gũi với khán giả 45+ |
-| Thứ Năm 07/01 | 19:30 | GỬI NGƯỜI ĐANG MỆT MÀ VẪN CỐ GẮNG | Bà Tiên Ban Phúc | Lưu lại nghe khi cần nghỉ ngơi | Chữa lành, kiểm chứng nhân vật phụ |
-| Thứ Sáu 08/01 | 06:00 | GỬI NGƯỜI MONG LƯƠNG VỀ ĐỦ ĐẦY | Thần Tài | Theo dõi, 12:00 hôm nay chúc người đang lo tiền nhà và chi phí | Tài lộc gắn với đời sống thật |
-| Thứ Sáu 08/01 | 12:00 | GỬI NGƯỜI ĐANG LO TIỀN NHÀ VÀ CHI PHÍ | Thần Tài | Lưu lại nghe mỗi sáng | Tài lộc gắn với chi phí đời sống thật |
-| Thứ Sáu 08/01 | 19:30 | GỬI NGƯỜI BẠN LUÔN GIÚP MÌNH LÚC KHÓ | Bà Chúa Tài Lộc | Theo dõi, 06:00 ngày mai chúc người dọn nhà đón tết sớm | Chia sẻ ngoài phạm vi gia đình |
-| Thứ Bảy 09/01 | 06:00 | GỬI NGƯỜI DỌN NHÀ ĐÓN TẾT SỚM | Ông Địa Phát Tài | Theo dõi, 12:00 hôm nay chúc người mua sắm tết cho cha mẹ | Nội dung chuẩn bị Tết, nhân vật phụ có chủ đích |
-| Thứ Bảy 09/01 | 12:00 | GỬI NGƯỜI MUA SẮM TẾT CHO CHA MẸ | Bà Chúa Tài Lộc | Gửi cho cha mẹ | Chuẩn bị Tết và hiếu thảo |
-| Thứ Bảy 09/01 | 19:30 | TẾT NÀY CON MONG ĐIỀU GÌ NHẤT? | Thần Tài | Bình luận điều con mong | Câu hỏi theo mùa, thu thập chủ đề |
-| Chủ Nhật 10/01 | 06:00 | GỬI NGƯỜI LUÔN LO CHO CHA MẸ Ở QUÊ | Thần Tài | Theo dõi, 12:00 hôm nay chúc người chuẩn bị tuần mới bên gia đình | Thử lại chủ đề thắng bằng nhân vật Thần Tài |
-| Chủ Nhật 10/01 | 12:00 | GỬI NGƯỜI CHUẨN BỊ TUẦN MỚI BÊN GIA ĐÌNH | Bà Chúa Tài Lộc | Theo dõi, 19:30 hôm nay chúc cảm ơn người đã ở lại cùng thần tài | Khép tuần bằng gia đình và lời hứa series |
-| Chủ Nhật 10/01 | 19:30 | CẢM ƠN NGƯỜI ĐÃ Ở LẠI CÙNG THẦN TÀI | Thần Tài | Theo dõi series tuần tới | Tổng kết series và mở vòng chủ đề tiếp theo |
+| Thứ Hai 04/01 | 06:00 | GỬI NGƯỜI ĐI LÀM NGÀY ĐẦU TUẦN | Thần Tài | Gửi lời chúc này tới người con thương | Xây thói quen xem buổi sáng |
+| Thứ Hai 04/01 | 12:00 | GỬI NGƯỜI LÀM VIỆC MÀ LÒNG LO CHO NHÀ | Thần Tài | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Kết hợp công việc và gia đình |
+| Thứ Hai 04/01 | 19:30 | GỬI NGƯỜI MẸ VỪA ĐI LÀM VỪA LO CHO NHÀ | Bà Chúa Tài Lộc | Lưu lời chúc này lại để nghe khi cần | Đánh đúng nhóm lõi phụ nữ 25–44 tuổi |
+| Thứ Ba 05/01 | 06:00 | GỬI CHỦ QUÁN NHỎ ĐANG LO CHI PHÍ | Thần Tài | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Làm ăn với hoàn cảnh cụ thể hơn video trước |
+| Thứ Ba 05/01 | 12:00 | GỬI NGƯỜI PHỤ NỮ LO CHI TIÊU GIA ĐÌNH | Bà Chúa Tài Lộc | Bình luận điều con đang mong hoặc lo nhất | Đánh đúng khán giả lõi và trách nhiệm chi tiêu |
+| Thứ Ba 05/01 | 19:30 | GỬI NGƯỜI CHA ÍT NÓI NHƯNG LUÔN LO | Bà Chúa Tài Lộc | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Mở rộng chủ đề gia đình sang người cha |
+| Thứ Tư 06/01 | 06:00 | GỬI NGƯỜI LÀM VIỆC XA GIA ĐÌNH | Thần Tài | Gửi lời chúc này tới người con thương | Kết hợp công việc và gia đình |
+| Thứ Tư 06/01 | 12:00 | GỬI NGƯỜI CON GỌI ĐIỆN VỀ NHÀ GIỜ NGHỈ TRƯA | Bà Chúa Tài Lộc | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Biến thể gia đình của video thắng |
+| Thứ Tư 06/01 | 19:30 | GỬI NGƯỜI ĐANG CHĂM CHA MẸ Ở QUÊ | Bà Chúa Tài Lộc | Lưu lời chúc này lại để nghe khi cần | Biến thể trực tiếp của nhóm thắng |
+| Thứ Năm 07/01 | 06:00 | GỬI NGƯỜI BÁN HÀNG ONLINE CHỜ ĐƠN | Thần Tài | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Đối tượng làm ăn cụ thể |
+| Thứ Năm 07/01 | 12:00 | GỬI NGƯỜI BÁN HÀNG Ở CHỢ | Ông Địa Phát Tài | Bình luận điều con đang mong hoặc lo nhất | Làm ăn nhỏ gần gũi với khán giả 45+ |
+| Thứ Năm 07/01 | 19:30 | GỬI NGƯỜI ĐANG MỆT MÀ VẪN CỐ GẮNG | Bà Tiên Ban Phúc | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Chữa lành, kiểm chứng nhân vật phụ |
+| Thứ Sáu 08/01 | 06:00 | GỬI NGƯỜI MONG LƯƠNG VỀ ĐỦ ĐẦY | Thần Tài | Gửi lời chúc này tới người con thương | Tài lộc gắn với đời sống thật |
+| Thứ Sáu 08/01 | 12:00 | GỬI NGƯỜI ĐANG LO TIỀN NHÀ VÀ CHI PHÍ | Thần Tài | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Tài lộc gắn với chi phí đời sống thật |
+| Thứ Sáu 08/01 | 19:30 | GỬI NGƯỜI BẠN LUÔN GIÚP MÌNH LÚC KHÓ | Bà Chúa Tài Lộc | Lưu lời chúc này lại để nghe khi cần | Chia sẻ ngoài phạm vi gia đình |
+| Thứ Bảy 09/01 | 06:00 | GỬI NGƯỜI DỌN NHÀ ĐÓN TẾT SỚM | Ông Địa Phát Tài | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Nội dung chuẩn bị Tết, nhân vật phụ có chủ đích |
+| Thứ Bảy 09/01 | 12:00 | GỬI NGƯỜI MUA SẮM TẾT CHO CHA MẸ | Bà Chúa Tài Lộc | Bình luận điều con đang mong hoặc lo nhất | Chuẩn bị Tết và hiếu thảo |
+| Thứ Bảy 09/01 | 19:30 | TẾT NÀY CON MONG ĐIỀU GÌ NHẤT? | Thần Tài | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Câu hỏi theo mùa, thu thập chủ đề |
+| Chủ Nhật 10/01 | 06:00 | GỬI NGƯỜI LUÔN LO CHO CHA MẸ Ở QUÊ | Thần Tài | Gửi lời chúc này tới người con thương | Thử lại chủ đề thắng bằng nhân vật Thần Tài |
+| Chủ Nhật 10/01 | 12:00 | GỬI NGƯỜI CHUẨN BỊ TUẦN MỚI BÊN GIA ĐÌNH | Bà Chúa Tài Lộc | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Khép tuần bằng gia đình |
+| Chủ Nhật 10/01 | 19:30 | CẢM ƠN NGƯỜI ĐÃ Ở LẠI CÙNG THẦN TÀI | Thần Tài | Lưu lời chúc này lại để nghe khi cần | Tổng kết series và mở vòng chủ đề tiếp theo |
 
 ## Ba kịch bản đầu tiên
 
 ### 28/12, 06:00 — Người con xa nhà cuối năm
 
-> Con xa nhà cuối năm, chắc lòng vẫn hướng về cha mẹ. Thần Tài chúc cha mẹ con ăn ngon, ngủ yên, nhà mình sớm đủ mặt bên mâm cơm ấm. Theo dõi kênh, sáng mai ta chúc người lo lương thưởng nhé!
+> Con xa nhà cuối năm, chắc lòng vẫn hướng về cha mẹ. Thần Tài chúc cha mẹ con ăn ngon, ngủ yên, nhà mình sớm đủ mặt bên mâm cơm ấm. Theo dõi kênh để nhận lời chúc mới mỗi ngày nhé!
 
-43 từ. Bình luận ghim: “Bạn đang xa nhà vì công việc hay học tập? Tuần này mình sẽ chúc riêng một hoàn cảnh được nhắc nhiều nhất.”
+42 từ. Bình luận ghim: “Bạn đang xa nhà vì công việc hay học tập? Tuần này mình sẽ chúc riêng một hoàn cảnh được nhắc nhiều nhất.”
 
 ### 28/12, 19:30 — Người vừa tan làm muộn
 
-> Con vừa tan làm muộn, người mệt mà lòng còn lo ngày mai. Bà chúc con ăn một bữa ấm, ngủ một giấc yên, sáng dậy đầu óc nhẹ nhàng. Theo dõi kênh, sáng mai Bà chúc người lo lương thưởng nhé!
+> Con vừa tan làm muộn, người mệt mà lòng còn lo ngày mai. Bà chúc con ăn một bữa ấm, ngủ một giấc yên, sáng dậy đầu óc nhẹ nhàng. Ở lại cùng Bà, mỗi ngày nhận một lời chúc ấm lòng nhé!
 
-42 từ. Bình luận ghim: “Tối nay bạn muốn nhận lời chúc cho công việc hay cho gia đình?”
+41 từ. Bình luận ghim: “Tối nay bạn muốn nhận lời chúc cho công việc hay cho gia đình?”
 
 ### 29/12, 06:00 — Người đang lo lương thưởng cuối năm
 
-> Con đang chờ lương thưởng cuối năm, chắc mong công sức được ghi nhận. Thần Tài chúc con nhận tin vui, chi tiêu sáng suốt, dành được khoản cho gia đình. Theo dõi kênh, trưa nay ta chúc người lo chi tiêu cuối tháng nhé!
+> Con đang chờ lương thưởng cuối năm, chắc mong công sức được ghi nhận. Thần Tài chúc con nhận tin vui, chi tiêu sáng suốt, dành được khoản cho gia đình. Theo dõi kênh để nhận lời chúc mới mỗi ngày nhé!
 
-45 từ. Bình luận ghim: “Cuối năm này, bạn mong nhất điều gì cho công việc của mình?”
+42 từ. Bình luận ghim: “Cuối năm này, bạn mong nhất điều gì cho công việc của mình?”
 
 ## Cách đọc kết quả sau 14 ngày
 

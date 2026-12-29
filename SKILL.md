@@ -34,9 +34,11 @@
 
 - Cụm sáo mòn như “ăn ngon, ngủ yên”, “bình an”, “nhẹ lòng”, “tài lộc dồi dào”, “vạn sự như ý” và “tiền vào như nước” chỉ dùng tối đa một lần trong chín video và không lặp trong cùng một ngày. Nếu thay người nhận bằng nhóm khác mà lời thoại vẫn hợp nguyên vẹn, viết lại vì quá chung.
 
-- Phân bổ CTA khoảng 70% theo dõi series, 15% gửi đúng người, 10% lưu lại và 5% bình luận thật. CTA theo dõi phải nêu chủ đề hoặc thời điểm của video tiếp theo và không lặp nguyên văn ở các video liên tiếp.
+- CTA luân phiên bốn mục đích theo dõi, bình luận, gửi lời chúc tới một người cụ thể và lưu lại, theo chu kỳ hai ngày trong lịch đăng: ngày thứ nhất là Theo dõi (06:00), Bình luận (12:00), Theo dõi (19:30); ngày thứ hai là Gửi lời chúc (06:00), Theo dõi (12:00), Lưu lại (19:30). CTA theo dõi chiếm khoảng 50% số video, ba loại còn lại mỗi loại khoảng 17%. Không nêu thời gian hay nội dung của video tiếp theo trong CTA, caption hay bình luận ghim. Mỗi CTA dài khoảng 7 đến 11 từ và được chỉnh theo người nhận, hoàn cảnh và nhân vật; không lặp nguyên văn một câu CTA trong chín video gần nhất.
 
-- Viết bình luận ghim là một câu hỏi thật liên quan đến hoàn cảnh của người xem. Không mồi bình luận bằng từ khóa và không hứa nhận lộc khi tương tác.
+- Mẫu CTA theo dõi: “Theo dõi kênh để nhận lời chúc mới mỗi ngày nhé!”, “Ở lại cùng Bà, mỗi ngày nhận một lời chúc ấm lòng nhé!”, “Theo dõi Thần Tài để không bỏ lỡ lời chúc dành cho con nhé!”. Mẫu CTA bình luận: “Con đang mong điều gì nhất, bình luận cho ta biết nhé!”, “Điều gì đang làm con lo nhất, kể Bà nghe nhé!”, hoặc câu bình luận ngắn không quá bốn từ khi hợp hoàn cảnh như “Bình luận: Đón nhận nhé!”. Mẫu CTA gửi lời chúc: “Gửi lời chúc này tới người con thương nhất nhé!”, “Gửi video này cho cha mẹ để cha mẹ ấm lòng nhé!”, “Chia sẻ lời chúc này tới người đang cần nó nhé!”; khi hook đã rõ người nhận thì gọi đúng mẹ, cha, vợ chồng, người bạn hay người đang cần lời chúc. Mẫu CTA lưu lại: “Lưu lời chúc này lại, khi mệt con mở nghe nhé!”, “Lưu video này lại, lúc lòng nặng con nghe lại nhé!”; gắn với hoàn cảnh của video như khi tính chi tiêu, trước tuần mới hay lúc cần nghỉ ngơi.
+
+- Caption và bình luận ghim đi cùng mục đích với CTA trong lời thoại, không thêm lời kêu gọi thứ hai. CTA bình luận thì bình luận ghim là câu hỏi thật liên quan đến hoàn cảnh của người xem; CTA theo dõi, gửi lời chúc hoặc lưu lại thì bình luận ghim là câu ấm áp cùng mục đích đó. Không hứa nhận lộc khi tương tác.
 
 - Không hứa chắc chắn giàu có, khỏi bệnh, thi đỗ, thăng chức hoặc đổi vận. Không dọa xui và không ép thả tim, chia sẻ hay theo dõi.
 

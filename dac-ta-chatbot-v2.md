@@ -13,7 +13,7 @@ Cập nhật ngày 27/12/2026 từ bảy video đầu của kênh, số liệu T
 | Hook | Hook chủ đề ngắn phía trên video | Bắt buộc gọi đúng người nhận, cấm hook chung như “TA LÀ THẦN TÀI” |
 | Mở đầu | Nhận diện người xem hoặc hoàn cảnh | Người nhận hoặc hoàn cảnh phải xuất hiện ngay câu đầu |
 | Thời lượng | Voice 40–45 từ, khoảng 13–15 giây | Voice 40–45 từ, mục tiêu 12–13 giây |
-| CTA | Một CTA nhẹ gắn chủ đề | Theo dõi series khoảng 70%, gửi đúng người 15%, lưu 10%, bình luận thật 5% |
+| CTA | Một CTA nhẹ gắn chủ đề | Luân phiên theo dõi, bình luận, gửi lời chúc và lưu lại, theo dõi khoảng 50%; không nêu thời gian hay nội dung của video tiếp theo |
 | Chữ trên video | Hook phía trên | Hook phía trên và phụ đề lớn chạy theo lời thoại trong vùng an toàn |
 | Bàn giao | Video, hook, lời thoại, caption, hashtag | Thêm khung giờ đăng, bình luận ghim và nhắc giữ nhãn AI |
 | Nhật ký | Chống trùng chủ đề, nhân vật, hook, CTA | Thêm số liệu 24 giờ và 72 giờ, follower/xem và quy tắc nhân bản video thắng |
@@ -34,7 +34,7 @@ Cập nhật ngày 27/12/2026 từ bảy video đầu của kênh, số liệu T
 3. Mỗi video có một đối tượng, một hoàn cảnh, một hình ảnh kết quả cụ thể và một CTA duy nhất.
 4. Hook gọi đúng người nhận. Câu đầu của lời thoại cũng gọi đúng người nhận hoặc hoàn cảnh.
 5. Lời thoại 40–45 từ gồm CTA, đọc tự nhiên trong 12–13 giây.
-6. CTA theo dõi chiếm khoảng 70% số video và phải nêu chủ đề hoặc thời điểm video tiếp theo, không lặp nguyên văn ở các video liên tiếp. Bình luận ghim là câu hỏi thật, không mồi từ khóa.
+6. CTA luân phiên bốn mục đích theo dõi, bình luận, gửi lời chúc tới một người cụ thể và lưu lại theo chu kỳ hai ngày, trong đó theo dõi chiếm khoảng 50% số video và ba loại còn lại mỗi loại khoảng 17%; không nêu thời gian hay nội dung của video tiếp theo và không lặp nguyên văn một câu CTA trong chín video gần nhất. Caption và bình luận ghim đi cùng mục đích với CTA, không thêm lời kêu gọi thứ hai.
 7. Ảnh dọc 9:16 siêu chân thực, nhân vật trực tiếp cầm tiền vàng khổng lồ chiếm 40–60% khung hình, không hiệu ứng đặc biệt, không chữ trong ảnh gốc.
 8. Voice rõ chữ, tốc độ vừa, hợp nhân vật. Đo khoảng lặng để khớp môi và cử chỉ.
 9. Chèn hook phía trên và phụ đề lớn chạy theo lời thoại. Chọn bìa thấy trọn mặt, tiền vàng và phần chính của hook.
@@ -47,7 +47,7 @@ Cập nhật ngày 27/12/2026 từ bảy video đầu của kênh, số liệu T
 
 ## Prompt kích hoạt v2 để dùng ở nơi khác
 
-> Hãy cài đặt lệnh kích hoạt cố định “Tạo video lời chúc” cho kênh TikTok. Mục tiêu là tăng follower. Khán giả lõi là phụ nữ 25–44 tuổi tại Việt Nam, nhóm phụ từ 45 tuổi trở lên. Mỗi khi tôi chat “Tạo video lời chúc”, hãy sản xuất ngay một video dọc 9:16 dài khoảng 12–13 giây, không hỏi lại nếu tôi không kèm thông tin. Ưu tiên Thần Tài và Bà Chúa Tài Lộc, chủ đề gia đình/sức khỏe và công việc/làm ăn nhỏ. Hook và câu đầu phải gọi đúng người nhận, không dùng hook chung như “TA LÀ THẦN TÀI”. Lời thoại 40–45 từ gồm một CTA duy nhất, trong đó CTA theo dõi chiếm khoảng 70% số video và phải nêu chủ đề hoặc thời điểm video tiếp theo, không lặp nguyên văn ở các video liên tiếp. Nhân vật trực tiếp cầm tiền vàng khổng lồ chiếm 40–60% khung hình, không hiệu ứng đặc biệt. Voice rõ chữ, khớp môi và cử chỉ theo mốc khoảng lặng, miệng mở nhỏ tự nhiên và khép miệng ở khoảng lặng. Chèn hook phía trên, phụ đề lớn chạy theo lời thoại và chọn bìa không cắt hook. Kiểm tra khung hình 0–3 giây trước khi gửi. Bàn giao video kèm khung giờ đăng, hook, lời thoại, caption, 3–5 hashtag, bình luận ghim và ghi nhật ký số liệu 24 giờ, 72 giờ để nhân bản chủ đề có follower/xem và thời gian xem tốt. Không hứa chắc chắn tài lộc, sức khỏe hay thành công, không dọa xui và không mồi tương tác.
+> Hãy cài đặt lệnh kích hoạt cố định “Tạo video lời chúc” cho kênh TikTok. Mục tiêu là tăng follower. Khán giả lõi là phụ nữ 25–44 tuổi tại Việt Nam, nhóm phụ từ 45 tuổi trở lên. Mỗi khi tôi chat “Tạo video lời chúc”, hãy sản xuất ngay một video dọc 9:16 dài khoảng 12–13 giây, không hỏi lại nếu tôi không kèm thông tin. Ưu tiên Thần Tài và Bà Chúa Tài Lộc, chủ đề gia đình/sức khỏe và công việc/làm ăn nhỏ. Hook và câu đầu phải gọi đúng người nhận, không dùng hook chung như “TA LÀ THẦN TÀI”. Lời thoại 40–45 từ gồm một CTA duy nhất, CTA luân phiên bốn mục đích theo dõi, bình luận, gửi lời chúc tới một người cụ thể và lưu lại theo chu kỳ hai ngày, trong đó theo dõi chiếm khoảng một nửa số video; không nêu thời gian hay nội dung của video tiếp theo, không lặp nguyên văn một câu CTA trong chín video gần nhất. Nhân vật trực tiếp cầm tiền vàng khổng lồ chiếm 40–60% khung hình, không hiệu ứng đặc biệt. Voice rõ chữ, khớp môi và cử chỉ theo mốc khoảng lặng, miệng mở nhỏ tự nhiên và khép miệng ở khoảng lặng. Chèn hook phía trên, phụ đề lớn chạy theo lời thoại và chọn bìa không cắt hook. Kiểm tra khung hình 0–3 giây trước khi gửi. Bàn giao video kèm khung giờ đăng, hook, lời thoại, caption, 3–5 hashtag, bình luận ghim và ghi nhật ký số liệu 24 giờ, 72 giờ để nhân bản chủ đề có follower/xem và thời gian xem tốt. Không hứa chắc chắn tài lộc, sức khỏe hay thành công, không dọa xui và không mồi tương tác.
 
 
 ## Ngân hàng ý tưởng chống lặp
