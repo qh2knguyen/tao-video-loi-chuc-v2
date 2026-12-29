@@ -54,7 +54,11 @@
 
 - Giữ nguyên khuôn mặt, trang phục, bối cảnh, đạo cụ và lượng tiền vàng trong một cảnh liên tục. Camera ổn định, không zoom đột ngột, không chuyển cảnh và không thêm nhạc lấn lời thoại.
 
-- Chèn hook phía trên video và phụ đề chạy theo lời thoại bằng chữ lớn, đúng dấu tiếng Việt, nằm trên vùng giao diện TikTok và không che mặt nhân vật.
+- Chèn hook và phụ đề đúng format mẫu người dùng đã duyệt ngày 28/12/2026, xem ảnh tham chiếu tại `~/workspace/than-tai/format-mau/mau-than-tai-an-trua-xa-nha.jpg` và `~/workspace/than-tai/format-mau/mau-ba-chua-tan-lam-muon.jpg` trước khi dựng chữ. Không đưa thanh trạng thái điện thoại, nút tạm dừng hay giao diện trình phát trong ảnh mẫu vào video.
+
+- Hook: một banner ngang gần trọn chiều rộng ở sát phía trên khung hình, nền đỏ sẫm, bo góc lớn, viền vàng mỏng; chữ vàng, in hoa toàn bộ, đậm, căn giữa, tối đa hai dòng, đúng dấu tiếng Việt, đủ lớn để đọc ngay ở khung đầu tiên và không che mặt nhân vật.
+
+- Phụ đề chạy theo lời thoại: hộp ngang gần trọn chiều rộng ở phần dưới khung hình, chồng lên vùng khay/tiền vàng nhưng nằm trên vùng giao diện TikTok và không che mặt; nền đen hoặc nâu đen bán trong suốt, bo góc nhẹ; chữ trắng, đậm, căn giữa, tối đa hai dòng mỗi cụm, đúng dấu tiếng Việt, giữ dấu câu, chia cụm theo nhịp nói và khoảng lặng của voice. Không dùng chữ phụ đề nhỏ, chữ chạy một dòng dài, nền đặc che kín tiền vàng, logo hay watermark.
 
 - Chọn khung bìa thấy trọn mặt, tiền vàng và phần chính của hook để lưới hồ sơ không cắt mất nội dung.
 

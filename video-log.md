@@ -1,6 +1,6 @@
 # Nhật ký video lời chúc — @ha.hay.hoi0
 
-Cập nhật lần cuối: 27/12/2026. Số liệu công khai kiểm tra khoảng 19:15 cùng ngày và có thể đã thay đổi.
+Cập nhật lần cuối: 29/12/2026. Số liệu công khai của bảy video đầu kiểm tra khoảng 19:15 ngày 27/12/2026 và có thể đã thay đổi.
 
 ## Bảy video đầu
 
@@ -27,8 +27,25 @@ Cập nhật lần cuối: 27/12/2026. Số liệu công khai kiểm tra khoản
 | Dự kiến 28/12/2026 06:00, đã sản xuất, chưa đăng | GỬI NGƯỜI CON XA NHÀ CUỐI NĂM | Thần Tài | Con xa nhà cuối năm | Theo dõi, sáng mai chúc người lo lương thưởng | than-tai/2026-12-28-con-xa-nha/than-tai-con-xa-nha-cuoi-nam-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
 | Dự kiến 28/12/2026 12:00, đã sản xuất, chưa đăng | GỬI NGƯỜI ĂN TRƯA MỘT MÌNH XA NHÀ | Thần Tài | Con ăn trưa một mình xa nhà | Theo dõi, 19:30 hôm nay chúc người tan làm muộn | than-tai/2026-12-28-1200-an-trua-mot-minh/than-tai-an-trua-mot-minh-xa-nha-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
 | Dự kiến 28/12/2026 19:30, đã sản xuất, chưa đăng | GỬI NGƯỜI VỪA TAN LÀM MUỘN | Bà Chúa Tài Lộc | Con vừa tan làm muộn | Theo dõi, 06:00 ngày mai chúc người lo lương thưởng | than-tai/2026-12-28-1930-tan-lam-muon/ba-chua-tai-loc-tan-lam-muon-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Dự kiến 29/12/2026 06:00, đã sản xuất 28/12/2026, chưa đăng | GỬI NGƯỜI ĐANG LO LƯƠNG THƯỞNG CUỐI NĂM | Thần Tài | Bảng thưởng cuối năm chưa về | Theo dõi, 12:00 hôm nay chúc người lo chi tiêu cuối tháng | than-tai/2026-12-29-0600-lo-luong-thuong/than-tai-lo-luong-thuong-hoan-chinh-v2.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Dự kiến 29/12/2026 19:30, đã sản xuất 28/12/2026, chưa đăng | GỬI VỢ CHỒNG LO CHO HAI BÊN GIA ĐÌNH | Bà Chúa Tài Lộc | Cha mẹ hai bên không nói ra | Theo dõi, 06:00 ngày mai chúc người bán hàng chưa chốt đơn | than-tai/2026-12-29-1930-vo-chong-hai-ben/ba-chua-vo-chong-hai-ben-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
 
 
 ## Chống lặp ý
 
 Ba video dự kiến ngày 28/12/2026 đều dùng trục sức khỏe/thân tâm với cụm ăn ngon, ngủ yên hoặc nghỉ yên và hình ảnh bữa ăn/giấc ngủ. Từ video tiếp theo, ghi thêm trục ý chúc, hình ảnh chính và cụm từ đã dùng; áp dụng quy tắc không lặp trong chín video gần nhất theo `ngan-hang-y-tuong-loi-chuc.md`.
+
+- 29/12/2026 06:00: trục chính công việc và cơ hội, trục phụ tiền bạc cụ thể; hình ảnh chính bảng thưởng chưa về/khoản biếu cha mẹ/tiền dự phòng; mở đầu khoảnh khắc đời thường với vật cụ thể; cụm đã dùng “công sức được ghi nhận”, “khoản biếu cha mẹ”, “tiền dự phòng”. Lời thoại 44 từ, voice 12,04 giây, file hoàn chỉnh 12,44 giây.
+- 29/12/2026 19:30: trục chính gia đình và kết nối; hình ảnh chính chốt ngày về thăm/cuộc gọi hỏi han cả hai nhà; mở đầu lời nhắn từ người thân; cụm đã dùng “chốt được ngày về”, “gọi điện hỏi han”, “ấm lòng cả hai nhà”. Lời thoại 44 từ, voice 12,21 giây, file hoàn chỉnh 12,63 giây, format banner hook đỏ sẫm và hộp phụ đề đen bán trong suốt theo mẫu duyệt 28/12/2026.
+
+## Video bổ sung/thử nghiệm ngoài lịch chính 42 video
+
+| Ngày giờ gợi ý đăng | Chủ đề / hook | Nhân vật | Mở đầu | CTA | File | Xem 24h | Xem 72h | Xem TB | Xem hết | Thích | Bình luận | Lưu | Chia sẻ | Follower mới | Follower/xem |
+|---|---|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Bổ sung, gợi ý 29/12/2026 21:00, đã sản xuất 28/12/2026, chưa đăng | GỬI NGƯỜI CHĂM CHỈ MÀ VẪN CHƯA DƯ DẢ | Thần Tài | Con chăm chỉ mà tiền bạc vẫn chưa dư dả | Bình luận “Đón nhận” | than-tai/bo-sung-2026-12-29-2100-cham-chi-chua-du-da/than-tai-cham-chi-chua-du-da-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Bổ sung, gợi ý 30/12/2026 21:00, đã sản xuất 28/12/2026, chưa đăng | GỬI NGƯỜI MẸ LUÔN ĐỂ MÌNH SAU CÙNG | Bà Chúa Tài Lộc | Con luôn lo cho cả nhà trước | Bình luận “Con xứng đáng” | than-tai/bo-sung-2026-12-30-2100-me-de-minh-sau-cung/ba-chua-me-de-minh-sau-cung-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Bổ sung, gợi ý 01/01/2027 21:00, đã sản xuất 28/12/2026, chưa đăng | GỬI NGƯỜI SẮP BẮT ĐẦU MỘT VIỆC MỚI | Thần Tài | Con sắp bắt đầu một việc mới | Bình luận “Con bắt đầu” | than-tai/bo-sung-2027-01-01-2100-bat-dau-viec-moi/than-tai-bat-dau-viec-moi-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+
+- Bổ sung 29/12/2026 21:00: trục chính công việc và cơ hội, trục phụ tiền bạc cụ thể; hình ảnh chính cơ hội đúng lúc/khoản dư cho gia đình; mở đầu gọi đúng hoàn cảnh; cụm đã dùng “gặp đúng cơ hội”, “công sức được đền đáp”, “khoản dư cho gia đình”. Lời thoại 40 từ, voice 12,99 giây, file hoàn chỉnh 13,40 giây, format mẫu duyệt 28/12/2026. Cần xem lại miệng mở rộng quanh 9,5 giây và còn mở trong khoảng lặng 11,6–12,0 giây.
+- Bổ sung 30/12/2026 21:00: trục chính tiền bạc cụ thể, trục phụ gia đình và kết nối; hình ảnh chính khoản nhỏ chăm sóc bản thân/khoản biếu cha mẹ; mở đầu gọi đúng hoàn cảnh; cụm đã dùng “tiền bạc đủ đầy”, “khoản nhỏ chăm sóc bản thân”, “biếu cha mẹ”. Lời thoại 42 từ, voice 12,75 giây, file hoàn chỉnh 13,17 giây, format mẫu duyệt 28/12/2026. Cần xem lại quanh 10,3 giây miệng còn hơi hé cười.
+- Bổ sung 01/01/2027 21:00: trục chính quan hệ và quý nhân, trục phụ công việc và cơ hội; hình ảnh chính gặp người tử tế/bước đầu thuận lợi; mở đầu gọi đúng hoàn cảnh; cụm đã dùng “gặp người tử tế”, “bước đầu thuận lợi”, “tiền bạc dần ổn định”. Lời thoại 42 từ, voice 12,68 giây, file hoàn chỉnh 13,10 giây, format mẫu duyệt 28/12/2026. Cần xem lại 0,2 giây, 5,85 giây, 7,2 giây, 10,65 giây và 11,55 giây.

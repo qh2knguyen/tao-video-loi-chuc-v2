@@ -1,11 +1,12 @@
 # Trạng thái sản xuất
 
-Cập nhật: 27/12/2026
+Cập nhật: 29/12/2026
 
 - Kênh: @ha.hay.hoi0
 - Plan: 42 video, 28/12/2026 đến 10/01/2027, ba video mỗi ngày lúc 06:00, 12:00 và 19:30 Asia/Bangkok.
 - CTA theo dõi: 30/42 video, khoảng 71%.
-- Đã sản xuất, chưa đăng: cả ba video ngày 28/12/2026 lúc 06:00, 12:00 và 19:30. Không sản xuất lại các ô này ở tài khoản khác.
-- Ô tiếp theo chưa sản xuất: 29/12/2026 06:00, “GỬI NGƯỜI ĐANG LO LƯƠNG THƯỞNG CUỐI NĂM”.
-- Ba video ngày 28/12 cùng dùng ý ăn ngon, ngủ yên hoặc nghỉ yên. Từ ô tiếp theo phải áp dụng `ngan-hang-y-tuong-loi-chuc.md` để chống lặp ý trong chín video gần nhất.
+- Đã sản xuất, chưa ghi nhận đã đăng: cả ba video ngày 28/12/2026 (06:00, 12:00, 19:30), video 29/12/2026 06:00 “GỬI NGƯỜI ĐANG LO LƯƠNG THƯỞNG CUỐI NĂM” (`than-tai/2026-12-29-0600-lo-luong-thuong/than-tai-lo-luong-thuong-hoan-chinh-v2.mp4`) và video 29/12/2026 19:30 “GỬI VỢ CHỒNG LO CHO HAI BÊN GIA ĐÌNH” (`than-tai/2026-12-29-1930-vo-chong-hai-ben/ba-chua-vo-chong-hai-ben-hoan-chinh.mp4`). Không sản xuất lại các ô này ở tài khoản khác.
+- Ô tiếp theo chưa sản xuất: 29/12/2026 12:00, “GỬI NGƯỜI ĐANG LO CHI TIÊU CUỐI THÁNG”. Ô 29/12/2026 12:00 bản nháp chưa đạt chuẩn khớp môi, chưa nên đăng; lần thử lại theo lịch lúc 23:35 ngày 28/12/2026 bị dịch vụ video từ chối lỗi 403 (video từ tác vụ theo lịch cần gói đăng ký Muse) — giới hạn cố định, không hẹn thử lại theo lịch nữa. Cần người dùng chat trực tiếp “Tạo video lời chúc” để dựng take 2 từ ảnh/voice/overlay đã sẵn trong `than-tai/2026-12-29-1200-lo-chi-tieu/`, không làm trùng hai ô còn lại. Tính đến tối 29/12/2026 ô này đã qua giờ đăng dự kiến mà vẫn chưa hoàn thành; nếu sản xuất tiếp, người dùng quyết định khung đăng thay thế. Ô chính tiếp theo sau đó là 30/12/2026 06:00 “GỬI NGƯỜI BÁN HÀNG CHƯA CHỐT ĐƠN HÔM NAY”, chưa sản xuất tính đến tối 29/12/2026.
+- Ba video ngày 28/12 cùng dùng ý ăn ngon, ngủ yên hoặc nghỉ yên. Video 29/12 06:00 đã chuyển sang trục công việc và cơ hội, hình ảnh bảng thưởng/khoản biếu cha mẹ/tiền dự phòng. Tiếp tục áp dụng `ngan-hang-y-tuong-loi-chuc.md` để chống lặp ý trong chín video gần nhất.
 - Sau mỗi video, cập nhật file này và `video-log.md` trên GitHub trước khi chuyển tài khoản để tránh làm trùng.
+- Video bổ sung/thử nghiệm ngoài lịch chính đã sản xuất ngày 28/12/2026, chưa ghi nhận đã đăng, không thay đổi ô tiếp theo của lịch chính: gợi ý 29/12/2026 21:00 “GỬI NGƯỜI CHĂM CHỈ MÀ VẪN CHƯA DƯ DẢ” (`than-tai/bo-sung-2026-12-29-2100-cham-chi-chua-du-da/than-tai-cham-chi-chua-du-da-hoan-chinh.mp4`), gợi ý 30/12/2026 21:00 “GỬI NGƯỜI MẸ LUÔN ĐỂ MÌNH SAU CÙNG” (`than-tai/bo-sung-2026-12-30-2100-me-de-minh-sau-cung/ba-chua-me-de-minh-sau-cung-hoan-chinh.mp4`), gợi ý 01/01/2027 21:00 “GỬI NGƯỜI SẮP BẮT ĐẦU MỘT VIỆC MỚI” (`than-tai/bo-sung-2027-01-01-2100-bat-dau-viec-moi/than-tai-bat-dau-viec-moi-hoan-chinh.mp4`). Cả ba dùng format banner hook đỏ sẫm/hộp phụ đề đen bán trong suốt theo mẫu duyệt 28/12/2026.

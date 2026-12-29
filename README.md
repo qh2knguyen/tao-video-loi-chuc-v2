@@ -1,6 +1,6 @@
 # Chatbot tạo video lời chúc v2
 
-Gói đóng gói chatbot và plan 14 ngày cho kênh TikTok @ha.hay.hoi0, cập nhật ngày 27/12/2026.
+Gói đóng gói chatbot và plan 14 ngày cho kênh TikTok @ha.hay.hoi0, cập nhật ngày 29/12/2026.
 
 ## Nội dung gói
 
@@ -11,7 +11,8 @@ Gói đóng gói chatbot và plan 14 ngày cho kênh TikTok @ha.hay.hoi0, cập 
 - `ngan-hang-y-tuong-loi-chuc.md`: tám trục ý chúc, năm cách mở đầu và quy tắc chống lặp trong chín video gần nhất.
 - `TRANG-THAI.md`: ô đã làm và ô tiếp theo, dùng để tránh sản xuất trùng khi chuyển tài khoản.
 - `prompt-kich-hoat.txt`: câu lệnh dán vào tài khoản Muse khác để cài đặt từ repo.
-- `box-video-2026-12-28-0600.md`: box của video đầu tiên đã sản xuất.
+- `box-video-*.md`: box của từng video đã sản xuất (khung giờ, hook, lời thoại, caption, bình luận ghim, mốc giây cần xem lại), gồm cả ba video tài lộc bổ sung ngoài lịch chính.
+- `format-mau/`: hai ảnh mẫu format hook/phụ đề đã duyệt ngày 28/12/2026 và script render overlay (`dung-overlay.py` dùng chung theo file cấu hình; `render_format.py` là bản đã dùng cho ba video bổ sung).
 
 ## Cài vào tài khoản Muse khác
 
@@ -26,7 +27,7 @@ Nếu Muse đích không đọc được link repo, tải file ZIP của repo t�
 
 GitHub chỉ lưu chatbot, plan và nhật ký. Video, ảnh và voice tạo ở tài khoản nào vẫn nằm ở tài khoản đó, trừ khi bạn tải xuống và lưu riêng.
 
-Sau mỗi video, cập nhật `video-log.md` và `TRANG-THAI.md` trên GitHub. Chỉ chuyển tài khoản sau khi hai file đã đồng bộ, nếu không tài khoản mới có thể sản xuất trùng ô.
+Sau mỗi video, cập nhật `video-log.md`, `TRANG-THAI.md` và file `box-video-*.md` của video đó trên GitHub. Chỉ chuyển tài khoản sau khi các file đã đồng bộ, nếu không tài khoản mới có thể sản xuất trùng ô. Tạo video từ tác vụ theo lịch có thể bị dịch vụ từ chối tùy gói đăng ký (đã gặp lỗi 403 ngày 28/12/2026); sản xuất bằng lệnh chat trực tiếp.
 
 ## Quy tắc chính
 
@@ -36,4 +37,5 @@ Sau mỗi video, cập nhật `video-log.md` và `TRANG-THAI.md` trên GitHub. C
 - Lời thoại 40–45 từ, video khoảng 12–13 giây, một CTA duy nhất.
 - CTA theo dõi khoảng 70%, gửi đúng người 15%, lưu lại 10%, bình luận thật 5%.
 - Ba video cùng ngày phải khác trục ý chúc, hình ảnh đời sống và cách mở đầu; cụm sáo mòn như “ăn ngon, ngủ yên” chỉ dùng tối đa một lần trong chín video.
+- Format chữ đã duyệt ngày 28/12/2026: hook trong banner đỏ sẫm bo góc lớn, viền vàng mỏng, gần trọn chiều rộng ở sát phía trên, chữ vàng in hoa đậm căn giữa tối đa hai dòng; phụ đề trong hộp đen/nâu đen bán trong suốt bo góc nhẹ, gần trọn chiều rộng ở phần dưới trên vùng khay vàng, chữ trắng đậm căn giữa tối đa hai dòng mỗi cụm, chạy theo nhịp voice. Ảnh mẫu ở `format-mau/`; không đưa giờ, pin hay nút tạm dừng trong ảnh chụp màn hình mẫu vào video.
 - Không hứa chắc chắn tài lộc, sức khỏe hay thành công, không dọa xui, không mồi tương tác. Giữ nhãn nội dung AI trên TikTok.
