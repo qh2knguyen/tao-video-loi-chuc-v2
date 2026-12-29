@@ -2,7 +2,8 @@
 
 **Giai đoạn:** Thứ Hai 28/12/2026 đến Chủ Nhật 10/01/2027  
 **Nhịp đăng:** 3 video/ngày, lúc 06:00, 12:00 và 19:30 (Asia/Bangkok), tổng 42 video  
-**Mục tiêu:** tăng follower bằng công thức đã có tín hiệu tốt nhất trên kênh.
+**Mục tiêu:** tăng follower bằng công thức đã có tín hiệu tốt nhất trên kênh.  
+**Tiến độ cập nhật 30/12/2026:** đã sản xuất 9/42 video (28/12–30/12/2026), chưa ghi nhận đã đăng; ô tiếp theo là 31/12/2026 06:00. Trạng thái chi tiết xem `TRANG-THAI.md`.
 
 ## Căn cứ từ dữ liệu kênh
 
@@ -50,11 +51,11 @@ Không nêu thời gian hay nội dung của video tiếp theo trong CTA. Bốn 
 | Thứ Hai 28/12 | 12:00 | GỬI NGƯỜI ĂN TRƯA MỘT MÌNH XA NHÀ | Thần Tài | Theo dõi kênh nhận lời chúc mỗi ngày (đã sản xuất theo CTA cũ) | Chạm hoàn cảnh nghỉ trưa của người đi làm xa |
 | Thứ Hai 28/12 | 19:30 | GỬI NGƯỜI VỪA TAN LÀM MUỘN | Bà Chúa Tài Lộc | Theo dõi kênh nhận lời chúc mỗi ngày (đã sản xuất theo CTA cũ) | Kiểm chứng khung tối |
 | Thứ Ba 29/12 | 06:00 | GỬI NGƯỜI ĐANG LO LƯƠNG THƯỞNG CUỐI NĂM | Thần Tài | Theo dõi kênh nhận lời chúc mỗi ngày (đã sản xuất theo CTA cũ) | Chủ đề công việc đúng thời điểm cuối năm |
-| Thứ Ba 29/12 | 12:00 | GỬI NGƯỜI ĐANG LO CHI TIÊU CUỐI THÁNG | Bà Chúa Tài Lộc | Lưu lại nghe khi tính toán chi tiêu (chưa hoàn thành; giữ CTA lưu lại như voice đã tạo) | Tài lộc gắn với trách nhiệm gia đình |
+| Thứ Ba 29/12 | 12:00 | GỬI NGƯỜI ĐANG LO CHI TIÊU CUỐI THÁNG | Bà Chúa Tài Lộc | Lưu lại nghe mỗi lần ngồi tính chi tiêu (đã sản xuất tối 29/12/2026, bản mới theo ý tưởng Luis gửi; khung gốc đã qua, Luis quyết định khung đăng thay thế) | Tài lộc gắn với trách nhiệm gia đình |
 | Thứ Ba 29/12 | 19:30 | GỬI VỢ CHỒNG LO CHO HAI BÊN GIA ĐÌNH | Bà Chúa Tài Lộc | Theo dõi kênh nhận lời chúc mỗi ngày (đã sản xuất theo CTA cũ) | Tăng chia sẻ trong gia đình |
-| Thứ Tư 30/12 | 06:00 | GỬI NGƯỜI BÁN HÀNG CHƯA CHỐT ĐƠN HÔM NAY | Thần Tài | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Thu thập nghề để chúc riêng hôm sau |
-| Thứ Tư 30/12 | 12:00 | GỬI NGƯỜI MẸ TRANH THỦ NGHỈ TRƯA | Bà Chúa Tài Lộc | Bình luận điều con đang mong hoặc lo nhất | Đánh đúng nhóm lõi phụ nữ 25–44 tuổi |
-| Thứ Tư 30/12 | 19:30 | GỬI NGƯỜI CHƯA KỊP VỀ THĂM CHA MẸ | Bà Chúa Tài Lộc | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Biến thể gần nhất của video thắng |
+| Thứ Tư 30/12 | 06:00 | GỬI NGƯỜI BÁN HÀNG CHƯA CHỐT ĐƠN HÔM NAY | Thần Tài | Theo dõi Thần Tài để nhận lời chúc ấm lòng (đã sản xuất tối 29/12/2026) | Bán hàng nhỏ/online, may mắn đúng thời điểm |
+| Thứ Tư 30/12 | 12:00 | GỬI NGƯỜI MẸ TRANH THỦ NGHỈ TRƯA | Bà Chúa Tài Lộc | Bình luận điều con đang mong nhất (đã sản xuất tối 29/12/2026) | Đánh đúng nhóm lõi phụ nữ 25–44 tuổi |
+| Thứ Tư 30/12 | 19:30 | GỬI NGƯỜI CHƯA KỊP VỀ THĂM CHA MẸ | Bà Chúa Tài Lộc | Theo dõi Bà để nhận lời chúc ấm lòng (đã sản xuất tối 29/12/2026; đang chờ làm lại bản hoàn chỉnh hơn khi giới hạn tạo video mở lại) | Biến thể gần nhất của video thắng |
 | Thứ Năm 31/12 | 06:00 | GỬI NGƯỜI ĐÃ VẤT VẢ SUỐT NĂM QUA | Thần Tài | Gửi lời chúc này tới người con thương | Động viên cuối năm, tạo lý do quay lại |
 | Thứ Năm 31/12 | 12:00 | GỬI NGƯỜI LÀM VIỆC NGÀY CUỐI CÙNG CỦA NĂM | Thần Tài | Theo dõi kênh để nhận lời chúc mới mỗi ngày | Động viên người đi làm cuối năm |
 | Thứ Năm 31/12 | 19:30 | ĐÊM CUỐI NĂM, GỬI CẢ NHÀ MÌNH | Bà Chúa Tài Lộc | Lưu lời chúc này lại để nghe khi cần | Nội dung sum vầy đúng đêm 31/12 |

@@ -1,18 +1,25 @@
 # Chatbot tạo video lời chúc v2
 
-Gói đóng gói chatbot và plan 14 ngày cho kênh TikTok, cập nhật ngày 29/12/2026.
+Gói đóng gói chatbot và plan 14 ngày cho kênh TikTok, cập nhật ngày 30/12/2026.
 
 ## Nội dung gói
 
 - `SKILL.md` và `skill.yaml`: kỹ năng vận hành chatbot.
 - `dac-ta-chatbot-v2.md`: đặc tả đầy đủ và căn cứ dữ liệu kênh.
 - `lich-dang-14-ngay.md`: 42 video từ 28/12/2026 đến 10/01/2027, ba video mỗi ngày lúc 06:00, 12:00 và 19:30.
-- `video-log.md`: nhật ký bảy video đầu, video đã sản xuất và mẫu ghi số liệu.
+- `video-log.md`: nhật ký video đã sản xuất (9/42 video lịch chính tính đến 30/12/2026, cộng ba video bổ sung) và mẫu ghi số liệu 24 giờ/72 giờ.
 - `ngan-hang-y-tuong-loi-chuc.md`: tám trục ý chúc, năm cách mở đầu và quy tắc chống lặp trong chín video gần nhất.
 - `TRANG-THAI.md`: ô đã làm và ô tiếp theo, dùng để tránh sản xuất trùng khi chuyển tài khoản.
 - `prompt-kich-hoat.txt`: câu lệnh dán vào tài khoản Muse khác để cài đặt từ repo.
 - `box-video-*.md`: box của từng video đã sản xuất (khung giờ, hook, lời thoại, caption, bình luận ghim, mốc giây cần xem lại), gồm cả ba video tài lộc bổ sung ngoài lịch chính.
 - `format-mau/`: hai ảnh mẫu format hook/phụ đề đã duyệt ngày 28/12/2026 và script render overlay (`dung-overlay.py` dùng chung theo file cấu hình; `render_format.py` là bản đã dùng cho ba video bổ sung).
+
+## Trạng thái hiện tại (30/12/2026)
+
+- Đã sản xuất 9/42 video lịch chính: cả ba video các ngày 28/12, 29/12 và 30/12/2026, chưa ghi nhận đã đăng. Ba video bổ sung ngoài lịch chính cũng đã sản xuất.
+- Ô tiếp theo chưa sản xuất: 31/12/2026 06:00, “GỬI NGƯỜI ĐÃ VẤT VẢ SUỐT NĂM QUA” (Thần Tài, CTA gửi lời chúc).
+- Video 30/12/2026 19:30 đang chờ làm lại bản hoàn chỉnh hơn khi giới hạn tạo video mở lại; chi tiết trong `TRANG-THAI.md` và `box-video-2026-12-30-1930.md`.
+- Chi tiết từng video (lời thoại, caption, bình luận ghim, mốc giây cần xem lại) nằm trong các file `box-video-*.md`; trục ý chúc và cụm từ đã dùng để chống lặp nằm trong `video-log.md`.
 
 ## Cài vào tài khoản Muse khác
 
