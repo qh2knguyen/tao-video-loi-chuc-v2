@@ -1,6 +1,47 @@
 # Nhật ký video lời chúc
 
-Cập nhật lần cuối: 01/01/2027 (đã sản xuất 11/42 video lịch chính và sáu video bổ sung, chưa ghi nhận đã đăng; bốn ô quá hạn gồm cả ba ô 31/12/2026 và ô 01/01/2027 06:00 đã được người dùng quyết định bỏ, không sản xuất bù; ô lịch chính tiếp theo là 02/01/2027 06:00; ba video bổ sung mới cho ngày 01/01/2027 gợi ý 15:30, 17:30 và 21:30 đã sản xuất ở side chat riêng theo lệnh trực tiếp). Số liệu công khai của bảy video đầu kiểm tra khoảng 19:15 ngày 27/12/2026 và có thể đã thay đổi.
+Cập nhật lần cuối: 01/01/2027 khoảng 16:55 Asia/Bangkok, đã đồng bộ theo kênh TikTok thật. Kênh có 455 người theo dõi, 26 video công khai, 1.579 lượt thích, 8.343 lượt xem, 119 bình luận, 198 lượt lưu và 55 lượt chia sẻ theo số liệu công khai tại thời điểm kiểm tra. Tên hiển thị trên các trang video mới kiểm tra là “Lời chúc Thần Tài 🧧”. Số liệu sẽ thay đổi theo thời gian; xem trung bình, xem hết và follower mới từng video vẫn cần TikTok Studio của chủ kênh.
+
+
+## Đồng bộ kênh thật — 26 video công khai
+
+Số liệu công khai kiểm tra 01/01/2027 khoảng 16:44–16:55 Asia/Bangkok. Đây là ảnh chụp tại thời điểm kiểm tra, không phải số liệu cố định 24 giờ hay 72 giờ. Follower mới, xem trung bình và xem hết từng video không công khai nên không ghi suy đoán.
+
+| Ngày giờ đăng thực tế | Hook / chủ đề | Nhân vật | CTA trên caption | Nguồn / đối chiếu | Xem | Thích | Bình luận | Lưu | Chia sẻ | Thích/xem |
+|---|---|---|---|---|---:|---:|---:|---:|---:|---:|
+| 25/12/2026 22:17 | TA LÀ THẦN TÀI | Thần Tài | Chưa rõ | Đầu kênh | 280 | 52 | 7 | 4 | 0 | 18.6% |
+| 25/12/2026 22:50 | NHÀ THẬT LỚN HAY BỮA CƠM ĐỦ MẶT NGƯỜI THÂN? | Nữ Hoàng Kim Bảo | Bình luận lựa chọn | Đầu kênh; sửa ngày so với nhật ký cũ ghi 26/12 | 244 | 13 | 0 | 0 | 0 | 5.3% |
+| 25/12/2026 23:23 | NGƯỜI TỪNG COI THƯỜNG CON NAY GẶP KHÓ KHĂN | Ông Địa | Bình luận lựa chọn | Đầu kênh; sửa ngày so với nhật ký cũ ghi 26/12 | 298 | 20 | 3 | 1 | 0 | 6.7% |
+| 26/12/2026 23:30 | GỬI CON ĐANG MIỆT MÀI ÔN BÀI MỖI ĐÊM | Ông Tiên | Gửi bạn cùng lớp | Đầu kênh; sửa ngày so với nhật ký cũ ghi 27/12 | 230 | 14 | 0 | 3 | 0 | 6.1% |
+| 27/12/2026 06:00 | GỬI NGƯỜI LUÔN LO CHO CHA MẸ | Bà Chúa Tài Lộc | Gửi đến cha mẹ | Đầu kênh | 452 | 74 | 3 | 7 | 1 | 16.4% |
+| 27/12/2026 15:17 | GỬI NGƯỜI ĐANG CỐ GẮNG Ở CHỖ LÀM | Nữ Thần Tài | Lưu lại nghe mỗi sáng | Đầu kênh | 317 | 45 | 1 | 7 | 5 | 14.2% |
+| 27/12/2026 16:43 | GỬI NGƯỜI BUÔN BÁN NHỎ CUỐI NĂM | Thần Tài | Gửi cho người buôn bán | Đầu kênh | 304 | 39 | 1 | 4 | 0 | 12.8% |
+| 28/12/2026 06:00 | GỬI NGƯỜI CON XA NHÀ CUỐI NĂM | Thần Tài | Theo dõi | Lịch chính 28/12 06:00, đã đăng đúng khung | 264 | 47 | 1 | 7 | 0 | 17.8% |
+| 28/12/2026 12:00 | GỬI NGƯỜI ĂN TRƯA MỘT MÌNH XA NHÀ | Thần Tài | Theo dõi | Lịch chính 28/12 12:00, đã đăng đúng khung | 301 | 68 | 0 | 2 | 0 | 22.6% |
+| 28/12/2026 19:30 | GỬI NGƯỜI VỪA TAN LÀM MUỘN | Bà Chúa Tài Lộc | Theo dõi | Lịch chính 28/12 19:30, đã đăng đúng khung | 253 | 31 | 1 | 1 | 1 | 12.3% |
+| 29/12/2026 06:00 | GỬI NGƯỜI ĐANG LO LƯƠNG THƯỞNG CUỐI NĂM | Thần Tài | Theo dõi | Lịch chính 29/12 06:00, đã đăng đúng khung | 242 | 49 | 2 | 2 | 1 | 20.2% |
+| 29/12/2026 08:00 | GỬI NGƯỜI MẸ LUÔN ĐỂ MÌNH SAU CÙNG | Bà Chúa Tài Lộc | Bình luận “Con xứng đáng” | Video bổ sung, đang ghim trên hồ sơ | 844 | 251 | 27 | 49 | 12 | 29.7% |
+| 29/12/2026 10:00 | GỬI NGƯỜI CHĂM CHỈ MÀ VẪN CHƯA DƯ DẢ | Thần Tài | Bình luận “Đón nhận” | Video bổ sung, đã đăng | 298 | 75 | 2 | 9 | 0 | 25.2% |
+| 30/12/2026 06:00 | GỬI NGƯỜI BÁN HÀNG CHƯA CHỐT ĐƠN HÔM NAY | Thần Tài | Theo dõi | Lịch chính 30/12 06:00, đã đăng đúng khung | 701 | 235 | 19 | 31 | 8 | 33.5% |
+| 30/12/2026 08:00 | GỬI NGƯỜI SẮP BẮT ĐẦU MỘT VIỆC MỚI | Thần Tài | Bình luận “Con bắt đầu” | Video bổ sung, đã đăng | 269 | 53 | 7 | 4 | 1 | 19.7% |
+| 30/12/2026 08:20 | GỬI NGƯỜI ĐANG LO CHI TIÊU CUỐI THÁNG | Bà Chúa Tài Lộc | Lưu lại khi tính chi tiêu | Lịch chính 29/12 12:00, đăng thực tế 30/12 08:20 | 324 | 58 | 2 | 4 | 3 | 17.9% |
+| 30/12/2026 12:00 | GỬI NGƯỜI MẸ TRANH THỦ NGHỈ TRƯA | Bà Chúa Tài Lộc | Bình luận điều đang mong nhất | Lịch chính 30/12 12:00, đã đăng đúng khung | 552 | 121 | 15 | 23 | 9 | 21.9% |
+| 31/12/2026 06:00 | GỬI NGƯỜI ĐÃ VẤT VẢ SUỐT NĂM QUA | Thần Tài | Gửi lời chúc tới người thương | Đã đăng trên kênh; nhật ký cũ từng ghi ô này bị bỏ | 371 | 96 | 12 | 15 | 9 | 25.9% |
+| 31/12/2026 09:00 | GỬI NGƯỜI ĐI CHỢ SÁNG CUỐI NĂM | Bà Chúa Tài Lộc | Bình luận món mua đầu tiên | Đã đăng trên kênh; chưa có trong nhật ký sản xuất nội bộ | 200 | 43 | 1 | 2 | 1 | 21.5% |
+| 31/12/2026 10:00 | GỬI NGƯỜI MUỐN BUÔNG CHUYỆN CŨ NĂM NAY | Bà Chúa Tài Lộc | Theo dõi | Đã đăng trên kênh; chưa có trong nhật ký sản xuất nội bộ | 550 | 33 | 2 | 6 | 2 | 6.0% |
+| 31/12/2026 12:00 | GỬI NGƯỜI LÀM VIỆC NGÀY CUỐI CÙNG CỦA NĂM | Thần Tài | Theo dõi | Đã đăng trên kênh; nhật ký cũ từng ghi ô này bị bỏ | 230 | 42 | 4 | 5 | 0 | 18.3% |
+| 31/12/2026 15:00 | GỬI NGƯỜI TRỰC CA CHIỀU CUỐI NĂM | Thần Tài | Theo dõi | Đã đăng trên kênh; chưa có trong nhật ký sản xuất nội bộ | 283 | 49 | 6 | 5 | 1 | 17.3% |
+| 31/12/2026 18:00 | ĐÊM CUỐI NĂM, GỬI CẢ NHÀ MÌNH | Bà Chúa Tài Lộc | Lưu lại nghe khi cần | Đã đăng trên kênh; nhật ký cũ từng ghi ô này bị bỏ | 226 | 32 | 1 | 5 | 0 | 14.2% |
+| 01/01/2027 06:00 | GỬI NGƯỜI BẮT ĐẦU NĂM MỚI VỚI NHIỀU LO TOAN | Thần Tài | Theo dõi | Đã đăng trên kênh; nhật ký cũ từng ghi ô này bị bỏ; chỉ 7 lượt xem khi kiểm tra, cần xem TikTok Studio | 7 | 3 | 1 | 0 | 0 | 42.9% |
+| 01/01/2027 13:01 | GỬI GIA ĐÌNH BÊN MÂM CƠM ĐẦU NĂM | Bà Chúa Tài Lộc | Bình luận điều đang mong nhất | Lịch chính 01/01 12:00, đăng thực tế 13:01 | 157 | 19 | 0 | 2 | 0 | 12.1% |
+| 01/01/2027 13:12 | GỬI CHA MẸ MỘT LỜI CHÚC ĐẦU NĂM | Bà Chúa Tài Lộc | Theo dõi | Lịch chính 01/01 19:30, đăng thực tế 13:12 | 146 | 17 | 1 | 0 | 1 | 11.6% |
+
+### Đối chiếu sản xuất và đăng thực tế
+
+- 26 video đã đăng gồm: 7 video đầu kênh, 9/11 video lịch chính đã sản xuất, 3/6 video bổ sung đã sản xuất và 7 video đã đăng nhưng chưa có trong nhật ký sản xuất nội bộ (sáu video ngày 31/12/2026 và video 01/01/2027 06:00).
+- Đã sản xuất nhưng chưa thấy trên kênh khi kiểm tra: “GỬI VỢ CHỒNG LO CHO HAI BÊN GIA ĐÌNH”, “GỬI NGƯỜI CHƯA KỊP VỀ THĂM CHA MẸ”, “GỬI NGƯỜI ĐANG GIỮ KHOẢN ĐỂ DÀNH ĐẦU NĂM”, “GỬI NGƯỜI BẠN CŨ LÂU RỒI CHƯA GẶP” và “GỬI NGƯỜI VẪN TỰ TRÁCH MÌNH CHƯA LO ĐỦ”.
+- Hai video bổ sung đã sản xuất sẵn đã được đưa vào lịch mới: “khoản để dành” ô 02/01/2027 12:00 và “bạn cũ” ô 08/01/2027 19:30. Video “tự trách” ưu tiên đăng tối 01/01/2027 khoảng 20:00–21:00. Hai video “vợ chồng hai bên” và “chưa kịp về thăm cha mẹ” giữ làm kho dự phòng, không đăng dồn và không sản xuất lại.
+- Không sản xuất lại bất kỳ hook nào trong bảng 26 video trên. Ô sản xuất mới tiếp theo là 02/01/2027 06:00 “GỬI NGƯỜI SÁNG NAY CHƯA CÓ KHÁCH MỞ HÀNG”.
 
 ## Bảy video đầu
 
@@ -24,17 +65,17 @@ Cập nhật lần cuối: 01/01/2027 (đã sản xuất 11/42 video lịch chí
 
 | Ngày giờ đăng | Chủ đề / hook | Nhân vật | Mở đầu | CTA | File | Xem 24h | Xem 72h | Xem TB | Xem hết | Thích | Bình luận | Lưu | Chia sẻ | Follower mới | Follower/xem |
 |---|---|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Dự kiến 28/12/2026 06:00, đã sản xuất, chưa đăng | GỬI NGƯỜI CON XA NHÀ CUỐI NĂM | Thần Tài | Con xa nhà cuối năm | Theo dõi, sáng mai chúc người lo lương thưởng | than-tai/2026-12-28-con-xa-nha/than-tai-con-xa-nha-cuoi-nam-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
-| Dự kiến 28/12/2026 12:00, đã sản xuất, chưa đăng | GỬI NGƯỜI ĂN TRƯA MỘT MÌNH XA NHÀ | Thần Tài | Con ăn trưa một mình xa nhà | Theo dõi, 19:30 hôm nay chúc người tan làm muộn | than-tai/2026-12-28-1200-an-trua-mot-minh/than-tai-an-trua-mot-minh-xa-nha-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
-| Dự kiến 28/12/2026 19:30, đã sản xuất, chưa đăng | GỬI NGƯỜI VỪA TAN LÀM MUỘN | Bà Chúa Tài Lộc | Con vừa tan làm muộn | Theo dõi, 06:00 ngày mai chúc người lo lương thưởng | than-tai/2026-12-28-1930-tan-lam-muon/ba-chua-tai-loc-tan-lam-muon-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
-| Dự kiến 29/12/2026 06:00, đã sản xuất 28/12/2026, chưa đăng | GỬI NGƯỜI ĐANG LO LƯƠNG THƯỞNG CUỐI NĂM | Thần Tài | Bảng thưởng cuối năm chưa về | Theo dõi, 12:00 hôm nay chúc người lo chi tiêu cuối tháng | than-tai/2026-12-29-0600-lo-luong-thuong/than-tai-lo-luong-thuong-hoan-chinh-v2.mp4 |  |  |  |  |  |  |  |  |  |  |
-| Dự kiến 29/12/2026 12:00, đã sản xuất tối 29/12/2026, bản mới theo ý tưởng Luis gửi, chưa đăng, Luis quyết định khung đăng thay thế | GỬI NGƯỜI ĐANG LO CHI TIÊU CUỐI THÁNG | Bà Chúa Tài Lộc | Con đang lo chi tiêu cuối tháng, khoản nào cũng phải cân nhắc | Lưu lại nghe mỗi lần con ngồi tính chi tiêu | than-tai/2026-12-29-1200-lo-chi-tieu/ba-chua-lo-chi-tieu-ban-moi-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
-| Dự kiến 29/12/2026 19:30, đã sản xuất 28/12/2026, chưa đăng | GỬI VỢ CHỒNG LO CHO HAI BÊN GIA ĐÌNH | Bà Chúa Tài Lộc | Cha mẹ hai bên không nói ra | Theo dõi, 06:00 ngày mai chúc người bán hàng chưa chốt đơn | than-tai/2026-12-29-1930-vo-chong-hai-ben/ba-chua-vo-chong-hai-ben-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
-| Dự kiến 30/12/2026 06:00, đã sản xuất tối 29/12/2026, chưa đăng | GỬI NGƯỜI BÁN HÀNG CHƯA CHỐT ĐƠN HÔM NAY | Thần Tài | Sáng nay con dọn quầy gọn gàng | Theo dõi Thần Tài để nhận lời chúc ấm lòng | than-tai/2026-12-30-0600-ban-hang-chua-chot-don/than-tai-ban-hang-chua-chot-don-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
-| Dự kiến 30/12/2026 12:00, đã sản xuất tối 29/12/2026, chưa đăng | GỬI NGƯỜI MẸ TRANH THỦ NGHỈ TRƯA | Bà Chúa Tài Lộc | Trưa nay con ngả lưng mười phút | Bình luận điều con đang mong nhất | than-tai/2026-12-30-1200-me-nghi-trua/ba-chua-me-nghi-trua-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
-| Dự kiến 30/12/2026 19:30, đã sản xuất tối 29/12/2026, chưa đăng | GỬI NGƯỜI CHƯA KỊP VỀ THĂM CHA MẸ | Bà Chúa Tài Lộc | Con chưa kịp về thăm cha mẹ | Theo dõi Bà để nhận lời chúc ấm lòng | than-tai/2026-12-30-1930-chua-kip-ve-tham-cha-me/ba-chua-chua-kip-ve-tham-cha-me-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
-| Dự kiến 01/01/2027 12:00, đã sản xuất 01/01/2027 theo lệnh chỉ định ô, chưa đăng | GỬI GIA ĐÌNH BÊN MÂM CƠM ĐẦU NĂM | Bà Chúa Tài Lộc | Mong mâm cơm đầu năm nhà mình thêm tiếng cười | Bình luận điều con đang mong nhất | than-tai/2027-01-01-1200-gia-dinh-mam-com-dau-nam/ba-chua-gia-dinh-mam-com-dau-nam-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
-| Dự kiến 01/01/2027 19:30, đã sản xuất 01/01/2027 theo lệnh chỉ định ô, chưa đăng | GỬI CHA MẸ MỘT LỜI CHÚC ĐẦU NĂM | Bà Chúa Tài Lộc | Chiếc điện thoại của cha mẹ vẫn để cạnh ấm trà | Theo dõi Bà để nhận lời chúc cho cha mẹ | than-tai/2027-01-01-1930-cha-me-loi-chuc-dau-nam/ba-chua-cha-me-loi-chuc-dau-nam-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Đã đăng thực tế 28/12/2026 06:00 | GỬI NGƯỜI CON XA NHÀ CUỐI NĂM | Thần Tài | Con xa nhà cuối năm | Theo dõi, sáng mai chúc người lo lương thưởng | than-tai/2026-12-28-con-xa-nha/than-tai-con-xa-nha-cuoi-nam-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Đã đăng thực tế 28/12/2026 12:00 | GỬI NGƯỜI ĂN TRƯA MỘT MÌNH XA NHÀ | Thần Tài | Con ăn trưa một mình xa nhà | Theo dõi, 19:30 hôm nay chúc người tan làm muộn | than-tai/2026-12-28-1200-an-trua-mot-minh/than-tai-an-trua-mot-minh-xa-nha-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Đã đăng thực tế 28/12/2026 19:30 | GỬI NGƯỜI VỪA TAN LÀM MUỘN | Bà Chúa Tài Lộc | Con vừa tan làm muộn | Theo dõi, 06:00 ngày mai chúc người lo lương thưởng | than-tai/2026-12-28-1930-tan-lam-muon/ba-chua-tai-loc-tan-lam-muon-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Đã đăng thực tế 29/12/2026 06:00 | GỬI NGƯỜI ĐANG LO LƯƠNG THƯỞNG CUỐI NĂM | Thần Tài | Bảng thưởng cuối năm chưa về | Theo dõi, 12:00 hôm nay chúc người lo chi tiêu cuối tháng | than-tai/2026-12-29-0600-lo-luong-thuong/than-tai-lo-luong-thuong-hoan-chinh-v2.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Đã đăng thực tế 30/12/2026 08:20, bản mới theo ý tưởng Luis gửi | GỬI NGƯỜI ĐANG LO CHI TIÊU CUỐI THÁNG | Bà Chúa Tài Lộc | Con đang lo chi tiêu cuối tháng, khoản nào cũng phải cân nhắc | Lưu lại nghe mỗi lần con ngồi tính chi tiêu | than-tai/2026-12-29-1200-lo-chi-tieu/ba-chua-lo-chi-tieu-ban-moi-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Đã sản xuất, chưa thấy trên kênh khi đồng bộ 01/01/2027 | GỬI VỢ CHỒNG LO CHO HAI BÊN GIA ĐÌNH | Bà Chúa Tài Lộc | Cha mẹ hai bên không nói ra | Theo dõi, 06:00 ngày mai chúc người bán hàng chưa chốt đơn | than-tai/2026-12-29-1930-vo-chong-hai-ben/ba-chua-vo-chong-hai-ben-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Đã đăng thực tế 30/12/2026 06:00 | GỬI NGƯỜI BÁN HÀNG CHƯA CHỐT ĐƠN HÔM NAY | Thần Tài | Sáng nay con dọn quầy gọn gàng | Theo dõi Thần Tài để nhận lời chúc ấm lòng | than-tai/2026-12-30-0600-ban-hang-chua-chot-don/than-tai-ban-hang-chua-chot-don-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Đã đăng thực tế 30/12/2026 12:00 | GỬI NGƯỜI MẸ TRANH THỦ NGHỈ TRƯA | Bà Chúa Tài Lộc | Trưa nay con ngả lưng mười phút | Bình luận điều con đang mong nhất | than-tai/2026-12-30-1200-me-nghi-trua/ba-chua-me-nghi-trua-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Đã sản xuất, chưa thấy trên kênh khi đồng bộ 01/01/2027 | GỬI NGƯỜI CHƯA KỊP VỀ THĂM CHA MẸ | Bà Chúa Tài Lộc | Con chưa kịp về thăm cha mẹ | Theo dõi Bà để nhận lời chúc ấm lòng | than-tai/2026-12-30-1930-chua-kip-ve-tham-cha-me/ba-chua-chua-kip-ve-tham-cha-me-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Đã đăng thực tế 01/01/2027 13:01 | GỬI GIA ĐÌNH BÊN MÂM CƠM ĐẦU NĂM | Bà Chúa Tài Lộc | Mong mâm cơm đầu năm nhà mình thêm tiếng cười | Bình luận điều con đang mong nhất | than-tai/2027-01-01-1200-gia-dinh-mam-com-dau-nam/ba-chua-gia-dinh-mam-com-dau-nam-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Đã đăng thực tế 01/01/2027 13:12 | GỬI CHA MẸ MỘT LỜI CHÚC ĐẦU NĂM | Bà Chúa Tài Lộc | Chiếc điện thoại của cha mẹ vẫn để cạnh ấm trà | Theo dõi Bà để nhận lời chúc cho cha mẹ | than-tai/2027-01-01-1930-cha-me-loi-chuc-dau-nam/ba-chua-cha-me-loi-chuc-dau-nam-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
 
 
 ## Chống lặp ý
@@ -54,12 +95,12 @@ Ba video dự kiến ngày 28/12/2026 đều dùng trục sức khỏe/thân tâ
 
 | Ngày giờ gợi ý đăng | Chủ đề / hook | Nhân vật | Mở đầu | CTA | File | Xem 24h | Xem 72h | Xem TB | Xem hết | Thích | Bình luận | Lưu | Chia sẻ | Follower mới | Follower/xem |
 |---|---|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Bổ sung, gợi ý 29/12/2026 21:00, đã sản xuất 28/12/2026, chưa đăng | GỬI NGƯỜI CHĂM CHỈ MÀ VẪN CHƯA DƯ DẢ | Thần Tài | Con chăm chỉ mà tiền bạc vẫn chưa dư dả | Bình luận “Đón nhận” | than-tai/bo-sung-2026-12-29-2100-cham-chi-chua-du-da/than-tai-cham-chi-chua-du-da-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
-| Bổ sung, gợi ý 30/12/2026 21:00, đã sản xuất 28/12/2026, chưa đăng | GỬI NGƯỜI MẸ LUÔN ĐỂ MÌNH SAU CÙNG | Bà Chúa Tài Lộc | Con luôn lo cho cả nhà trước | Bình luận “Con xứng đáng” | than-tai/bo-sung-2026-12-30-2100-me-de-minh-sau-cung/ba-chua-me-de-minh-sau-cung-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
-| Bổ sung, gợi ý 01/01/2027 21:00, đã sản xuất 28/12/2026, chưa đăng | GỬI NGƯỜI SẮP BẮT ĐẦU MỘT VIỆC MỚI | Thần Tài | Con sắp bắt đầu một việc mới | Bình luận “Con bắt đầu” | than-tai/bo-sung-2027-01-01-2100-bat-dau-viec-moi/than-tai-bat-dau-viec-moi-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
-| Bổ sung, gợi ý 01/01/2027 15:30, đã sản xuất 01/01/2027, chưa đăng | GỬI NGƯỜI ĐANG GIỮ KHOẢN ĐỂ DÀNH ĐẦU NĂM | Thần Tài | Chiếc hũ để dành đầu năm của con | Theo dõi, ở lại cùng Thần Tài nhận lời chúc ấm lòng | than-tai/bo-sung-2027-01-01-1530-khoan-de-danh-dau-nam/than-tai-khoan-de-danh-dau-nam-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
-| Bổ sung, gợi ý 01/01/2027 17:30, đã sản xuất 01/01/2027, chưa đăng | GỬI NGƯỜI BẠN CŨ LÂU RỒI CHƯA GẶP | Bà Chúa Tài Lộc | Tấm ảnh cũ vẫn còn nụ cười | Gửi lời chúc này tới người bạn cũ ấy | than-tai/bo-sung-2027-01-01-1730-ban-cu-lau-chua-gap/ba-chua-ban-cu-lau-chua-gap-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
-| Bổ sung, gợi ý 01/01/2027 21:30, đã sản xuất 01/01/2027, chưa đăng | GỬI NGƯỜI VẪN TỰ TRÁCH MÌNH CHƯA LO ĐỦ | Thần Tài | Hôm nay con viết ba việc mình đã làm được | Theo dõi Thần Tài để nhận lời chúc dịu dàng | than-tai/bo-sung-2027-01-01-2130-tu-trach-chua-lo-du/than-tai-tu-trach-chua-lo-du-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Bổ sung, đã đăng thực tế 29/12/2026 10:00 | GỬI NGƯỜI CHĂM CHỈ MÀ VẪN CHƯA DƯ DẢ | Thần Tài | Con chăm chỉ mà tiền bạc vẫn chưa dư dả | Bình luận “Đón nhận” | than-tai/bo-sung-2026-12-29-2100-cham-chi-chua-du-da/than-tai-cham-chi-chua-du-da-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Bổ sung, đã đăng thực tế 29/12/2026 08:00, đang ghim | GỬI NGƯỜI MẸ LUÔN ĐỂ MÌNH SAU CÙNG | Bà Chúa Tài Lộc | Con luôn lo cho cả nhà trước | Bình luận “Con xứng đáng” | than-tai/bo-sung-2026-12-30-2100-me-de-minh-sau-cung/ba-chua-me-de-minh-sau-cung-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Bổ sung, đã đăng thực tế 30/12/2026 08:00 | GỬI NGƯỜI SẮP BẮT ĐẦU MỘT VIỆC MỚI | Thần Tài | Con sắp bắt đầu một việc mới | Bình luận “Con bắt đầu” | than-tai/bo-sung-2027-01-01-2100-bat-dau-viec-moi/than-tai-bat-dau-viec-moi-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Bổ sung đã sản xuất, chưa đăng; đưa vào ô 02/01/2027 12:00 | GỬI NGƯỜI ĐANG GIỮ KHOẢN ĐỂ DÀNH ĐẦU NĂM | Thần Tài | Chiếc hũ để dành đầu năm của con | Theo dõi, ở lại cùng Thần Tài nhận lời chúc ấm lòng | than-tai/bo-sung-2027-01-01-1530-khoan-de-danh-dau-nam/than-tai-khoan-de-danh-dau-nam-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Bổ sung đã sản xuất, chưa đăng; đưa vào ô 08/01/2027 19:30 | GỬI NGƯỜI BẠN CŨ LÂU RỒI CHƯA GẶP | Bà Chúa Tài Lộc | Tấm ảnh cũ vẫn còn nụ cười | Gửi lời chúc này tới người bạn cũ ấy | than-tai/bo-sung-2027-01-01-1730-ban-cu-lau-chua-gap/ba-chua-ban-cu-lau-chua-gap-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
+| Bổ sung đã sản xuất, chưa đăng; ưu tiên đăng tối 01/01/2027 20:00–21:00 | GỬI NGƯỜI VẪN TỰ TRÁCH MÌNH CHƯA LO ĐỦ | Thần Tài | Hôm nay con viết ba việc mình đã làm được | Theo dõi Thần Tài để nhận lời chúc dịu dàng | than-tai/bo-sung-2027-01-01-2130-tu-trach-chua-lo-du/than-tai-tu-trach-chua-lo-du-hoan-chinh.mp4 |  |  |  |  |  |  |  |  |  |  |
 
 - Bổ sung 29/12/2026 21:00: trục chính công việc và cơ hội, trục phụ tiền bạc cụ thể; hình ảnh chính cơ hội đúng lúc/khoản dư cho gia đình; mở đầu gọi đúng hoàn cảnh; cụm đã dùng “gặp đúng cơ hội”, “công sức được đền đáp”, “khoản dư cho gia đình”. Lời thoại 40 từ, voice 12,99 giây, file hoàn chỉnh 13,40 giây, format mẫu duyệt 28/12/2026. Cần xem lại miệng mở rộng quanh 9,5 giây và còn mở trong khoảng lặng 11,6–12,0 giây.
 - Bổ sung 30/12/2026 21:00: trục chính tiền bạc cụ thể, trục phụ gia đình và kết nối; hình ảnh chính khoản nhỏ chăm sóc bản thân/khoản biếu cha mẹ; mở đầu gọi đúng hoàn cảnh; cụm đã dùng “tiền bạc đủ đầy”, “khoản nhỏ chăm sóc bản thân”, “biếu cha mẹ”. Lời thoại 42 từ, voice 12,75 giây, file hoàn chỉnh 13,17 giây, format mẫu duyệt 28/12/2026. Cần xem lại quanh 10,3 giây miệng còn hơi hé cười.

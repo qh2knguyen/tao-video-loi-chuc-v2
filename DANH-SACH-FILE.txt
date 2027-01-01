@@ -1,11 +1,12 @@
-BẢN ĐỒNG BỘ GITHUB — tao-video-loi-chuc-v2 — 01/01/2027 (bản v2, đã thay ảnh mẫu nhân vật)
+BẢN ĐỒNG BỘ GITHUB — tao-video-loi-chuc-v2 — 01/01/2027 (bản v4, mới nhất; đã loại bỏ ID kênh)
 
-Các file trong gói (đúng cấu trúc thư mục gốc của repo):
+Gói này thay cho các bản v3, v2 và bản không hậu tố trước đó. Toàn bộ ID kênh, đường dẫn kênh và link/ID từng video đã được loại bỏ khỏi gói. Các file trong gói xếp đúng cấu trúc thư mục gốc của repo:
 - video-log.md
 - TRANG-THAI.md
 - dac-ta-chatbot-v2.md
 - lich-dang-14-ngay.md
 - ngan-hang-y-tuong-loi-chuc.md
+- chien-luoc-tiktok-1000-follower.md
 - SKILL.md
 - skill.yaml
 - box-video-2027-01-01-1200.md
@@ -19,11 +20,25 @@ Các file trong gói (đúng cấu trúc thư mục gốc của repo):
 - format-mau/mau-than-tai-mau-3.jpg
 - format-mau/render_format.py
 
-THAY ĐỔI ẢNH MẪU NHÂN VẬT (người dùng chọn ngày 01/01/2027):
-- Thần Tài: dùng luân phiên format-mau/mau-than-tai-mau-1.jpg (mẫu 1, áo đỏ truyền thống, râu đen pha bạc, nền nhà Tết hoa đào) và format-mau/mau-than-tai-mau-3.jpg (mẫu 3, áo đỏ rượu, râu ngắn, nền phòng khách sáng có cây quất).
-- Bà Chúa Tài Lộc: format-mau/mau-ba-chua-tai-loc.jpg theo ảnh người dùng đính kèm (mũ đỏ thêu vàng có tua hạt vàng, áo đỏ thêu vàng, nền phòng thờ đèn lồng nến hoa lan), đã làm sạch banner hook/phụ đề.
-- CẦN XÓA khỏi format-mau/ trên GitHub: mau-than-tai-an-trua-xa-nha.jpg và mau-ba-chua-tan-lam-muon.jpg (ảnh mẫu cũ, không còn dùng).
-- SKILL.md và TRANG-THAI.md đã cập nhật đường dẫn ảnh mẫu mới.
+THAY ĐỔI MỚI TRONG BẢN V4:
+- Thêm chien-luoc-tiktok-1000-follower.md: phân tích kênh TikTok lời chúc chiều 01/01/2027 (455 người theo dõi, 26 video công khai, 1.579 lượt thích) và chiến lược tăng lên 1.000 người theo dõi.
+- Cập nhật lich-dang-14-ngay.md: viết lại lịch 02–10/01/2027 gồm 27 ô theo chiến lược 1.000 follower; người mẹ/phụ nữ lo cho nhà 10 video, bán hàng nhỏ/tiền bạc cụ thể 9, cha mẹ/gia đình 6, quan hệ/bản sắc 2; CTA theo dõi 14, bình luận khẳng định 6, gửi lời chúc 4, lưu lại 3; bỏ câu hỏi lựa chọn và nhân vật phụ.
+- Cập nhật video-log.md: đồng bộ theo kênh TikTok thật, bảng đủ 26 video công khai với giờ đăng thực tế, lượt xem/thích/bình luận/lưu/chia sẻ, tỷ lệ thích/xem từng video; tổng 8.343 lượt xem, 119 bình luận, 198 lượt lưu, 55 lượt chia sẻ tại thời điểm kiểm tra.
+- Cập nhật TRANG-THAI.md: đối chiếu sản xuất/đăng thực tế. Đã sản xuất nhưng chưa thấy trên kênh: vợ chồng hai bên, chưa kịp về thăm cha mẹ, khoản để dành, bạn cũ và tự trách. Khoản để dành dùng ô 02/01 12:00, bạn cũ dùng ô 08/01 19:30, tự trách ưu tiên đăng tối 01/01 khoảng 20:00–21:00.
+- Ô sản xuất mới tiếp theo: 02/01/2027 06:00 “GỬI NGƯỜI SÁNG NAY CHƯA CÓ KHÁCH MỞ HÀNG”, Thần Tài, CTA theo dõi dành cho người bán hàng.
 
-Lưu ý: gói này không chứa README.md, prompt-kich-hoat.txt, .gitignore và các box-video cũ trước 01/01/2027 vì các file đó không thay đổi trong đợt này. Khi đồng bộ, ghi đè/thêm các file trong gói và xóa hai ảnh mẫu cũ nêu trên, đừng xóa các file còn lại trên GitHub.
-Trạng thái kèm theo: lịch chính 11/42, bốn ô quá hạn đã bỏ không làm bù, sáu video bổ sung đã sản xuất, ô lịch chính tiếp theo 02/01/2027 06:00.
+THAY ĐỔI ẢNH MẪU NHÂN VẬT (người dùng chọn ngày 01/01/2027, giữ nguyên từ bản v2):
+- Thần Tài dùng luân phiên format-mau/mau-than-tai-mau-1.jpg và format-mau/mau-than-tai-mau-3.jpg.
+- Bà Chúa Tài Lộc dùng format-mau/mau-ba-chua-tai-loc.jpg, đã làm sạch banner hook/phụ đề.
+- CẦN XÓA khỏi format-mau/ trên GitHub nếu còn tồn tại: mau-than-tai-an-trua-xa-nha.jpg và mau-ba-chua-tan-lam-muon.jpg.
+
+Lưu ý: gói này không chứa README.md, prompt-kich-hoat.txt, .gitignore và các box-video cũ trước 01/01/2027 vì các file đó không thay đổi trong đợt này. Khi đồng bộ, ghi đè/thêm các file trong gói, xóa hai ảnh mẫu cũ nêu trên nếu còn, và đừng xóa các file còn lại trên GitHub. DANH-SACH-FILE.txt là file hướng dẫn của gói, không cần đưa lên repo.
+
+Câu commit gợi ý:
+Cập nhật lịch 02–10/01 và đồng bộ nhật ký theo kênh TikTok thật
+
+- Thêm chiến lược tăng kênh lời chúc từ 455 lên 1.000 người theo dõi
+- Viết lại 27 ô lịch 02–10/01 theo hai trụ cột người mẹ và bán hàng nhỏ
+- Đồng bộ video-log theo 26 video công khai, giờ đăng và số liệu thực tế
+- Cập nhật TRANG-THAI với các video đã sản xuất nhưng chưa đăng
+- Giữ ảnh mẫu Thần Tài mẫu 1, mẫu 3 và Bà Chúa Tài Lộc mới
