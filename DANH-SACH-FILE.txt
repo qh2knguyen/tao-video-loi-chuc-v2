@@ -1,0 +1,29 @@
+BẢN ĐỒNG BỘ GITHUB — tao-video-loi-chuc-v2 — 01/01/2027 (bản v2, đã thay ảnh mẫu nhân vật)
+
+Các file trong gói (đúng cấu trúc thư mục gốc của repo):
+- video-log.md
+- TRANG-THAI.md
+- dac-ta-chatbot-v2.md
+- lich-dang-14-ngay.md
+- ngan-hang-y-tuong-loi-chuc.md
+- SKILL.md
+- skill.yaml
+- box-video-2027-01-01-1200.md
+- box-video-2027-01-01-1930.md
+- box-video-bo-sung-2027-01-01-1530.md
+- box-video-bo-sung-2027-01-01-1730.md
+- box-video-bo-sung-2027-01-01-2130.md
+- format-mau/dung-overlay.py
+- format-mau/mau-ba-chua-tai-loc.jpg
+- format-mau/mau-than-tai-mau-1.jpg
+- format-mau/mau-than-tai-mau-3.jpg
+- format-mau/render_format.py
+
+THAY ĐỔI ẢNH MẪU NHÂN VẬT (người dùng chọn ngày 01/01/2027):
+- Thần Tài: dùng luân phiên format-mau/mau-than-tai-mau-1.jpg (mẫu 1, áo đỏ truyền thống, râu đen pha bạc, nền nhà Tết hoa đào) và format-mau/mau-than-tai-mau-3.jpg (mẫu 3, áo đỏ rượu, râu ngắn, nền phòng khách sáng có cây quất).
+- Bà Chúa Tài Lộc: format-mau/mau-ba-chua-tai-loc.jpg theo ảnh người dùng đính kèm (mũ đỏ thêu vàng có tua hạt vàng, áo đỏ thêu vàng, nền phòng thờ đèn lồng nến hoa lan), đã làm sạch banner hook/phụ đề.
+- CẦN XÓA khỏi format-mau/ trên GitHub: mau-than-tai-an-trua-xa-nha.jpg và mau-ba-chua-tan-lam-muon.jpg (ảnh mẫu cũ, không còn dùng).
+- SKILL.md và TRANG-THAI.md đã cập nhật đường dẫn ảnh mẫu mới.
+
+Lưu ý: gói này không chứa README.md, prompt-kich-hoat.txt, .gitignore và các box-video cũ trước 01/01/2027 vì các file đó không thay đổi trong đợt này. Khi đồng bộ, ghi đè/thêm các file trong gói và xóa hai ảnh mẫu cũ nêu trên, đừng xóa các file còn lại trên GitHub.
+Trạng thái kèm theo: lịch chính 11/42, bốn ô quá hạn đã bỏ không làm bù, sáu video bổ sung đã sản xuất, ô lịch chính tiếp theo 02/01/2027 06:00.

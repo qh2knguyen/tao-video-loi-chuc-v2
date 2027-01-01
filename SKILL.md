@@ -56,7 +56,8 @@
 
 - Giữ nguyên khuôn mặt, trang phục, bối cảnh, đạo cụ và lượng tiền vàng trong một cảnh liên tục. Camera ổn định, không zoom đột ngột, không chuyển cảnh và không thêm nhạc lấn lời thoại.
 
-- Chèn hook và phụ đề đúng format mẫu người dùng đã duyệt ngày 28/12/2026, xem ảnh tham chiếu tại `~/workspace/than-tai/format-mau/mau-than-tai-an-trua-xa-nha.jpg` và `~/workspace/than-tai/format-mau/mau-ba-chua-tan-lam-muon.jpg` trước khi dựng chữ. Không đưa thanh trạng thái điện thoại, nút tạm dừng hay giao diện trình phát trong ảnh mẫu vào video.
+- Ảnh mẫu nhân vật người dùng đã chọn lại ngày 01/01/2027: Thần Tài dùng luân phiên hai mẫu `~/workspace/than-tai/format-mau/mau-than-tai-mau-1.jpg` (áo đỏ truyền thống, râu đen pha bạc, nền nhà Tết hoa đào) và `~/workspace/than-tai/format-mau/mau-than-tai-mau-3.jpg` (áo đỏ rượu, râu ngắn, nền phòng khách sáng có cây quất); Bà Chúa Tài Lộc dùng mẫu `~/workspace/than-tai/format-mau/mau-ba-chua-tai-loc.jpg` (mũ đỏ thêu vàng có tua hạt vàng, áo đỏ thêu vàng, nền phòng thờ đèn lồng nến hoa lan). Khi tạo ảnh gốc, dùng ảnh mẫu tương ứng làm tham chiếu nhân vật/trang phục/khay vàng, bỏ mọi chữ và giao diện trong ảnh tham chiếu nếu có.
+- Chèn hook và phụ đề đúng format chữ mẫu người dùng đã duyệt ngày 28/12/2026. Không đưa thanh trạng thái điện thoại, nút tạm dừng hay giao diện trình phát trong ảnh mẫu vào video.
 
 - Hook: một banner ngang gần trọn chiều rộng ở sát phía trên khung hình, nền đỏ sẫm, bo góc lớn, viền vàng mỏng; chữ vàng, in hoa toàn bộ, đậm, căn giữa, tối đa hai dòng, đúng dấu tiếng Việt, đủ lớn để đọc ngay ở khung đầu tiên và không che mặt nhân vật.
 
